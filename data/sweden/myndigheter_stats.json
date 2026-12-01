@@ -1,32 +1,32 @@
 {
   "global": {
     "all": {
-      "active": 49,
-      "inactive": 292,
+      "active": 5,
+      "inactive": 335,
       "closed": 66,
       "none": 359,
-      "total": 766
+      "total": 765
     },
     "x": {
-      "active": 44,
-      "inactive": 296,
+      "active": 0,
+      "inactive": 339,
       "closed": 66,
       "none": 360,
-      "total": 766
+      "total": 765
     },
     "bluesky": {
-      "active": 6,
-      "inactive": 10,
+      "active": 5,
+      "inactive": 11,
       "closed": 0,
-      "none": 750,
-      "total": 766
+      "none": 749,
+      "total": 765
     },
     "mastodon": {
       "active": 0,
       "inactive": 0,
       "closed": 0,
-      "none": 766,
-      "total": 766
+      "none": 765,
+      "total": 765
     }
   },
   "parties": {}

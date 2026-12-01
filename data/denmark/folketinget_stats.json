@@ -1,143 +1,53 @@
 {
   "global": {
     "all": {
-      "active": 89,
-      "inactive": 78,
+      "active": 9,
+      "inactive": 158,
       "closed": 4,
       "none": 8,
       "total": 179
     },
     "x": {
-      "active": 85,
-      "inactive": 75,
+      "active": 0,
+      "inactive": 160,
       "closed": 11,
       "none": 8,
       "total": 179
     },
     "bluesky": {
-      "active": 17,
-      "inactive": 66,
+      "active": 9,
+      "inactive": 74,
       "closed": 0,
       "none": 96,
       "total": 179
     },
     "mastodon": {
-      "active": 1,
-      "inactive": 8,
+      "active": 0,
+      "inactive": 9,
       "closed": 0,
       "none": 170,
       "total": 179
     }
   },
   "parties": {
-    "Moderaterne": {
-      "all": {
-        "active": 7,
-        "inactive": 5,
-        "closed": 0,
-        "none": 0,
-        "total": 12
-      },
-      "x": {
-        "active": 7,
-        "inactive": 5,
-        "closed": 0,
-        "none": 0,
-        "total": 12
-      },
-      "bluesky": {
-        "active": 1,
-        "inactive": 5,
-        "closed": 0,
-        "none": 6,
-        "total": 12
-      },
-      "mastodon": {
-        "active": 0,
-        "inactive": 1,
-        "closed": 0,
-        "none": 11,
-        "total": 12
-      }
-    },
-    "Borgernes Parti": {
-      "all": {
-        "active": 1,
-        "inactive": 0,
-        "closed": 0,
-        "none": 0,
-        "total": 1
-      },
-      "x": {
-        "active": 1,
-        "inactive": 0,
-        "closed": 0,
-        "none": 0,
-        "total": 1
-      },
-      "bluesky": {
-        "active": 0,
-        "inactive": 1,
-        "closed": 0,
-        "none": 0,
-        "total": 1
-      },
-      "mastodon": {
-        "active": 0,
-        "inactive": 0,
-        "closed": 0,
-        "none": 1,
-        "total": 1
-      }
-    },
-    "Naleraq": {
-      "all": {
-        "active": 0,
-        "inactive": 1,
-        "closed": 0,
-        "none": 0,
-        "total": 1
-      },
-      "x": {
-        "active": 0,
-        "inactive": 1,
-        "closed": 0,
-        "none": 0,
-        "total": 1
-      },
-      "bluesky": {
-        "active": 0,
-        "inactive": 0,
-        "closed": 0,
-        "none": 1,
-        "total": 1
-      },
-      "mastodon": {
-        "active": 0,
-        "inactive": 0,
-        "closed": 0,
-        "none": 1,
-        "total": 1
-      }
-    },
     "Venstre": {
       "all": {
-        "active": 12,
-        "inactive": 9,
+        "active": 1,
+        "inactive": 20,
         "closed": 0,
         "none": 2,
         "total": 23
       },
       "x": {
-        "active": 11,
-        "inactive": 9,
+        "active": 0,
+        "inactive": 20,
         "closed": 1,
         "none": 2,
         "total": 23
       },
       "bluesky": {
-        "active": 3,
-        "inactive": 11,
+        "active": 1,
+        "inactive": 13,
         "closed": 0,
         "none": 9,
         "total": 23
@@ -150,146 +60,26 @@
         "total": 23
       }
     },
-    "Dansk Folkeparti": {
+    "SF": {
       "all": {
-        "active": 5,
-        "inactive": 1,
+        "active": 2,
+        "inactive": 13,
         "closed": 0,
-        "none": 1,
-        "total": 7
+        "none": 0,
+        "total": 15
       },
       "x": {
-        "active": 5,
-        "inactive": 1,
-        "closed": 0,
-        "none": 1,
-        "total": 7
+        "active": 0,
+        "inactive": 13,
+        "closed": 2,
+        "none": 0,
+        "total": 15
       },
       "bluesky": {
-        "active": 0,
-        "inactive": 0,
-        "closed": 0,
-        "none": 7,
-        "total": 7
-      },
-      "mastodon": {
-        "active": 0,
-        "inactive": 2,
+        "active": 2,
+        "inactive": 8,
         "closed": 0,
         "none": 5,
-        "total": 7
-      }
-    },
-    "Javnaðarflokkurin": {
-      "all": {
-        "active": 0,
-        "inactive": 1,
-        "closed": 0,
-        "none": 0,
-        "total": 1
-      },
-      "x": {
-        "active": 0,
-        "inactive": 1,
-        "closed": 0,
-        "none": 0,
-        "total": 1
-      },
-      "bluesky": {
-        "active": 0,
-        "inactive": 0,
-        "closed": 0,
-        "none": 1,
-        "total": 1
-      },
-      "mastodon": {
-        "active": 0,
-        "inactive": 0,
-        "closed": 0,
-        "none": 1,
-        "total": 1
-      }
-    },
-    "Socialdemokratiet": {
-      "all": {
-        "active": 14,
-        "inactive": 31,
-        "closed": 3,
-        "none": 2,
-        "total": 50
-      },
-      "x": {
-        "active": 14,
-        "inactive": 31,
-        "closed": 3,
-        "none": 2,
-        "total": 50
-      },
-      "bluesky": {
-        "active": 0,
-        "inactive": 17,
-        "closed": 0,
-        "none": 33,
-        "total": 50
-      },
-      "mastodon": {
-        "active": 0,
-        "inactive": 2,
-        "closed": 0,
-        "none": 48,
-        "total": 50
-      }
-    },
-    "Det Konservative Folkeparti": {
-      "all": {
-        "active": 8,
-        "inactive": 1,
-        "closed": 0,
-        "none": 1,
-        "total": 10
-      },
-      "x": {
-        "active": 8,
-        "inactive": 1,
-        "closed": 0,
-        "none": 1,
-        "total": 10
-      },
-      "bluesky": {
-        "active": 1,
-        "inactive": 7,
-        "closed": 0,
-        "none": 2,
-        "total": 10
-      },
-      "mastodon": {
-        "active": 0,
-        "inactive": 0,
-        "closed": 0,
-        "none": 10,
-        "total": 10
-      }
-    },
-    "Liberal Alliance": {
-      "all": {
-        "active": 13,
-        "inactive": 2,
-        "closed": 0,
-        "none": 0,
-        "total": 15
-      },
-      "x": {
-        "active": 13,
-        "inactive": 1,
-        "closed": 1,
-        "none": 0,
-        "total": 15
-      },
-      "bluesky": {
-        "active": 0,
-        "inactive": 6,
-        "closed": 0,
-        "none": 9,
         "total": 15
       },
       "mastodon": {
@@ -300,54 +90,24 @@
         "total": 15
       }
     },
-    "Sambandsflokkurin": {
-      "all": {
-        "active": 0,
-        "inactive": 1,
-        "closed": 0,
-        "none": 0,
-        "total": 1
-      },
-      "x": {
-        "active": 0,
-        "inactive": 1,
-        "closed": 0,
-        "none": 0,
-        "total": 1
-      },
-      "bluesky": {
-        "active": 0,
-        "inactive": 0,
-        "closed": 0,
-        "none": 1,
-        "total": 1
-      },
-      "mastodon": {
-        "active": 0,
-        "inactive": 0,
-        "closed": 0,
-        "none": 1,
-        "total": 1
-      }
-    },
     "Danmarksdemokraterne": {
       "all": {
-        "active": 8,
-        "inactive": 7,
+        "active": 0,
+        "inactive": 15,
         "closed": 1,
         "none": 0,
         "total": 16
       },
       "x": {
-        "active": 8,
-        "inactive": 7,
+        "active": 0,
+        "inactive": 15,
         "closed": 1,
         "none": 0,
         "total": 16
       },
       "bluesky": {
-        "active": 1,
-        "inactive": 4,
+        "active": 0,
+        "inactive": 5,
         "closed": 0,
         "none": 11,
         "total": 16
@@ -360,64 +120,34 @@
         "total": 16
       }
     },
-    "Radikale Venstre": {
+    "Borgernes Parti": {
       "all": {
-        "active": 2,
-        "inactive": 4,
+        "active": 0,
+        "inactive": 1,
         "closed": 0,
         "none": 0,
-        "total": 6
+        "total": 1
       },
       "x": {
-        "active": 1,
-        "inactive": 2,
-        "closed": 3,
+        "active": 0,
+        "inactive": 1,
+        "closed": 0,
         "none": 0,
-        "total": 6
+        "total": 1
       },
       "bluesky": {
-        "active": 2,
-        "inactive": 3,
+        "active": 0,
+        "inactive": 1,
         "closed": 0,
-        "none": 1,
-        "total": 6
+        "none": 0,
+        "total": 1
       },
       "mastodon": {
         "active": 0,
         "inactive": 0,
         "closed": 0,
-        "none": 6,
-        "total": 6
-      }
-    },
-    "Enhedslisten": {
-      "all": {
-        "active": 6,
-        "inactive": 3,
-        "closed": 0,
-        "none": 0,
-        "total": 9
-      },
-      "x": {
-        "active": 6,
-        "inactive": 3,
-        "closed": 0,
-        "none": 0,
-        "total": 9
-      },
-      "bluesky": {
-        "active": 1,
-        "inactive": 3,
-        "closed": 0,
-        "none": 5,
-        "total": 9
-      },
-      "mastodon": {
-        "active": 1,
-        "inactive": 1,
-        "closed": 0,
-        "none": 7,
-        "total": 9
+        "none": 1,
+        "total": 1
       }
     },
     "Inuit Ataqatigiit": {
@@ -450,54 +180,114 @@
         "total": 1
       }
     },
-    "SF": {
+    "Moderaterne": {
       "all": {
-        "active": 7,
-        "inactive": 8,
+        "active": 1,
+        "inactive": 11,
         "closed": 0,
         "none": 0,
-        "total": 15
+        "total": 12
       },
       "x": {
-        "active": 5,
-        "inactive": 8,
-        "closed": 2,
+        "active": 0,
+        "inactive": 12,
+        "closed": 0,
         "none": 0,
-        "total": 15
+        "total": 12
       },
       "bluesky": {
-        "active": 5,
+        "active": 1,
         "inactive": 5,
         "closed": 0,
-        "none": 5,
-        "total": 15
+        "none": 6,
+        "total": 12
+      },
+      "mastodon": {
+        "active": 0,
+        "inactive": 1,
+        "closed": 0,
+        "none": 11,
+        "total": 12
+      }
+    },
+    "Naleraq": {
+      "all": {
+        "active": 0,
+        "inactive": 1,
+        "closed": 0,
+        "none": 0,
+        "total": 1
+      },
+      "x": {
+        "active": 0,
+        "inactive": 1,
+        "closed": 0,
+        "none": 0,
+        "total": 1
+      },
+      "bluesky": {
+        "active": 0,
+        "inactive": 0,
+        "closed": 0,
+        "none": 1,
+        "total": 1
       },
       "mastodon": {
         "active": 0,
         "inactive": 0,
         "closed": 0,
-        "none": 15,
-        "total": 15
+        "none": 1,
+        "total": 1
+      }
+    },
+    "Javnaðarflokkurin": {
+      "all": {
+        "active": 0,
+        "inactive": 1,
+        "closed": 0,
+        "none": 0,
+        "total": 1
+      },
+      "x": {
+        "active": 0,
+        "inactive": 1,
+        "closed": 0,
+        "none": 0,
+        "total": 1
+      },
+      "bluesky": {
+        "active": 0,
+        "inactive": 0,
+        "closed": 0,
+        "none": 1,
+        "total": 1
+      },
+      "mastodon": {
+        "active": 0,
+        "inactive": 0,
+        "closed": 0,
+        "none": 1,
+        "total": 1
       }
     },
     "Alternativet": {
       "all": {
-        "active": 4,
-        "inactive": 1,
+        "active": 2,
+        "inactive": 3,
         "closed": 0,
         "none": 1,
         "total": 6
       },
       "x": {
-        "active": 4,
-        "inactive": 1,
+        "active": 0,
+        "inactive": 5,
         "closed": 0,
         "none": 1,
         "total": 6
       },
       "bluesky": {
-        "active": 3,
-        "inactive": 2,
+        "active": 2,
+        "inactive": 3,
         "closed": 0,
         "none": 1,
         "total": 6
@@ -508,6 +298,216 @@
         "closed": 0,
         "none": 6,
         "total": 6
+      }
+    },
+    "Liberal Alliance": {
+      "all": {
+        "active": 0,
+        "inactive": 15,
+        "closed": 0,
+        "none": 0,
+        "total": 15
+      },
+      "x": {
+        "active": 0,
+        "inactive": 14,
+        "closed": 1,
+        "none": 0,
+        "total": 15
+      },
+      "bluesky": {
+        "active": 0,
+        "inactive": 6,
+        "closed": 0,
+        "none": 9,
+        "total": 15
+      },
+      "mastodon": {
+        "active": 0,
+        "inactive": 0,
+        "closed": 0,
+        "none": 15,
+        "total": 15
+      }
+    },
+    "Dansk Folkeparti": {
+      "all": {
+        "active": 0,
+        "inactive": 6,
+        "closed": 0,
+        "none": 1,
+        "total": 7
+      },
+      "x": {
+        "active": 0,
+        "inactive": 6,
+        "closed": 0,
+        "none": 1,
+        "total": 7
+      },
+      "bluesky": {
+        "active": 0,
+        "inactive": 0,
+        "closed": 0,
+        "none": 7,
+        "total": 7
+      },
+      "mastodon": {
+        "active": 0,
+        "inactive": 2,
+        "closed": 0,
+        "none": 5,
+        "total": 7
+      }
+    },
+    "Socialdemokratiet": {
+      "all": {
+        "active": 0,
+        "inactive": 45,
+        "closed": 3,
+        "none": 2,
+        "total": 50
+      },
+      "x": {
+        "active": 0,
+        "inactive": 45,
+        "closed": 3,
+        "none": 2,
+        "total": 50
+      },
+      "bluesky": {
+        "active": 0,
+        "inactive": 17,
+        "closed": 0,
+        "none": 33,
+        "total": 50
+      },
+      "mastodon": {
+        "active": 0,
+        "inactive": 2,
+        "closed": 0,
+        "none": 48,
+        "total": 50
+      }
+    },
+    "Det Konservative Folkeparti": {
+      "all": {
+        "active": 0,
+        "inactive": 9,
+        "closed": 0,
+        "none": 1,
+        "total": 10
+      },
+      "x": {
+        "active": 0,
+        "inactive": 9,
+        "closed": 0,
+        "none": 1,
+        "total": 10
+      },
+      "bluesky": {
+        "active": 0,
+        "inactive": 8,
+        "closed": 0,
+        "none": 2,
+        "total": 10
+      },
+      "mastodon": {
+        "active": 0,
+        "inactive": 0,
+        "closed": 0,
+        "none": 10,
+        "total": 10
+      }
+    },
+    "Radikale Venstre": {
+      "all": {
+        "active": 1,
+        "inactive": 5,
+        "closed": 0,
+        "none": 0,
+        "total": 6
+      },
+      "x": {
+        "active": 0,
+        "inactive": 3,
+        "closed": 3,
+        "none": 0,
+        "total": 6
+      },
+      "bluesky": {
+        "active": 1,
+        "inactive": 4,
+        "closed": 0,
+        "none": 1,
+        "total": 6
+      },
+      "mastodon": {
+        "active": 0,
+        "inactive": 0,
+        "closed": 0,
+        "none": 6,
+        "total": 6
+      }
+    },
+    "Enhedslisten": {
+      "all": {
+        "active": 2,
+        "inactive": 7,
+        "closed": 0,
+        "none": 0,
+        "total": 9
+      },
+      "x": {
+        "active": 0,
+        "inactive": 9,
+        "closed": 0,
+        "none": 0,
+        "total": 9
+      },
+      "bluesky": {
+        "active": 2,
+        "inactive": 2,
+        "closed": 0,
+        "none": 5,
+        "total": 9
+      },
+      "mastodon": {
+        "active": 0,
+        "inactive": 2,
+        "closed": 0,
+        "none": 7,
+        "total": 9
+      }
+    },
+    "Sambandsflokkurin": {
+      "all": {
+        "active": 0,
+        "inactive": 1,
+        "closed": 0,
+        "none": 0,
+        "total": 1
+      },
+      "x": {
+        "active": 0,
+        "inactive": 1,
+        "closed": 0,
+        "none": 0,
+        "total": 1
+      },
+      "bluesky": {
+        "active": 0,
+        "inactive": 0,
+        "closed": 0,
+        "none": 1,
+        "total": 1
+      },
+      "mastodon": {
+        "active": 0,
+        "inactive": 0,
+        "closed": 0,
+        "none": 1,
+        "total": 1
       }
     }
   }

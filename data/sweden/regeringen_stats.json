@@ -1,15 +1,15 @@
 {
   "global": {
     "all": {
-      "active": 6,
-      "inactive": 11,
+      "active": 0,
+      "inactive": 17,
       "closed": 1,
       "none": 2,
       "total": 20
     },
     "x": {
-      "active": 6,
-      "inactive": 11,
+      "active": 0,
+      "inactive": 17,
       "closed": 1,
       "none": 2,
       "total": 20
@@ -30,47 +30,17 @@
     }
   },
   "parties": {
-    "Moderaterna": {
-      "all": {
-        "active": 2,
-        "inactive": 7,
-        "closed": 0,
-        "none": 2,
-        "total": 11
-      },
-      "x": {
-        "active": 2,
-        "inactive": 7,
-        "closed": 0,
-        "none": 2,
-        "total": 11
-      },
-      "bluesky": {
-        "active": 0,
-        "inactive": 0,
-        "closed": 0,
-        "none": 11,
-        "total": 11
-      },
-      "mastodon": {
-        "active": 0,
-        "inactive": 0,
-        "closed": 0,
-        "none": 11,
-        "total": 11
-      }
-    },
     "Kristdemokraterna": {
       "all": {
-        "active": 4,
-        "inactive": 1,
+        "active": 0,
+        "inactive": 5,
         "closed": 0,
         "none": 0,
         "total": 5
       },
       "x": {
-        "active": 4,
-        "inactive": 1,
+        "active": 0,
+        "inactive": 5,
         "closed": 0,
         "none": 0,
         "total": 5
@@ -88,6 +58,36 @@
         "closed": 0,
         "none": 5,
         "total": 5
+      }
+    },
+    "Moderaterna": {
+      "all": {
+        "active": 0,
+        "inactive": 9,
+        "closed": 0,
+        "none": 2,
+        "total": 11
+      },
+      "x": {
+        "active": 0,
+        "inactive": 9,
+        "closed": 0,
+        "none": 2,
+        "total": 11
+      },
+      "bluesky": {
+        "active": 0,
+        "inactive": 0,
+        "closed": 0,
+        "none": 11,
+        "total": 11
+      },
+      "mastodon": {
+        "active": 0,
+        "inactive": 0,
+        "closed": 0,
+        "none": 11,
+        "total": 11
       }
     },
     "Liberalerna": {

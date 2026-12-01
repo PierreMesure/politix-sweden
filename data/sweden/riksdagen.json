@@ -42,9 +42,9 @@
     }
   },
   {
-    "id": "Q113864862",
-    "name": "Agneta Nilsson",
-    "party": "Socialdemokraterna",
+    "id": "Q113862801",
+    "name": "Agnes Hultén",
+    "party": "Vänsterpartiet",
     "last_check": null,
     "social": {
       "x": null,
@@ -67,6 +67,17 @@
     }
   },
   {
+    "id": "Q141503156",
+    "name": "Ajda Asgari",
+    "party": "Miljöpartiet",
+    "last_check": null,
+    "social": {
+      "x": null,
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
     "id": "Q65499866",
     "name": "Alexander Christiansson",
     "party": "Sverigedemokraterna",
@@ -75,6 +86,20 @@
       "x": {
         "handle": "AOchristiansson",
         "last_post": "2025-12-27T01:37:59+00:00"
+      },
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q141505363",
+    "name": "Alexander Svensson",
+    "party": "Moderaterna",
+    "last_check": null,
+    "social": {
+      "x": {
+        "handle": "A_Svensson95",
+        "last_post": null
       },
       "bluesky": null,
       "mastodon": null
@@ -109,15 +134,26 @@
     }
   },
   {
-    "id": "Q70621742",
-    "name": "Alireza Akhondi",
-    "party": "Centerpartiet",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "id": "Q123382669",
+    "name": "Alice Landerholm",
+    "party": null,
+    "last_check": null,
     "social": {
       "x": {
-        "handle": "AlirezaAkhondi",
-        "last_post": "2026-01-30T12:07:16+00:00"
+        "handle": "landerholmalice",
+        "last_post": null
       },
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q114031241",
+    "name": "Amalia Rud Stenlöf",
+    "party": "Socialdemokraterna",
+    "last_check": null,
+    "social": {
+      "x": null,
       "bluesky": null,
       "mastodon": null
     }
@@ -126,20 +162,34 @@
     "id": "Q24018140",
     "name": "Amanda Lind",
     "party": "Miljöpartiet",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
     "social": {
       "x": {
         "handle": "amandalind_",
         "last_post": "2026-01-11T17:37:14+00:00"
       },
+      "bluesky": {
+        "handle": "amandalindmp.bsky.social",
+        "last_post": "2025-12-14T12:44:47.036Z"
+      },
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q122887932",
+    "name": "Amanda Lindblad",
+    "party": "Socialdemokraterna",
+    "last_check": null,
+    "social": {
+      "x": null,
       "bluesky": null,
       "mastodon": null
     }
   },
   {
-    "id": "Q71137237",
-    "name": "Amanda Palmstierna",
-    "party": "Miljöpartiet",
+    "id": "Q141505331",
+    "name": "Amanda Thonander",
+    "party": "Moderaterna",
     "last_check": null,
     "social": {
       "x": null,
@@ -170,31 +220,6 @@
       "x": {
         "handle": "EkegrenSolna",
         "last_post": "2026-01-18T13:05:41+00:00"
-      },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q116866668",
-    "name": "Anders Karlsson",
-    "party": "Centerpartiet",
-    "last_check": null,
-    "social": {
-      "x": null,
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q5891398",
-    "name": "Anders W. Jonsson",
-    "party": "Centerpartiet",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
-    "social": {
-      "x": {
-        "handle": "anderswjonsson",
-        "last_post": "2023-11-28T10:28:16+00:00"
       },
       "bluesky": null,
       "mastodon": null
@@ -243,10 +268,35 @@
     }
   },
   {
+    "id": "Q131382039",
+    "name": "Andrea Kronvall",
+    "party": "Sverigedemokraterna",
+    "last_check": null,
+    "social": {
+      "x": null,
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q141510321",
+    "name": "Andreas Ahlqvist",
+    "party": "Sverigedemokraterna",
+    "last_check": null,
+    "social": {
+      "x": {
+        "handle": "AndyAhlqvist",
+        "last_post": null
+      },
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
     "id": "Q64684689",
     "name": "Andreas Lennkvist Manriquez",
     "party": "Vänsterpartiet",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
     "social": {
       "x": {
         "handle": "A_Lennkvist",
@@ -260,15 +310,29 @@
     }
   },
   {
-    "id": "Q71062310",
-    "name": "Angelica Lundberg",
-    "party": "Sverigedemokraterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "id": "Q141503037",
+    "name": "Andrine Winther",
+    "party": "Socialdemokraterna",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
     "social": {
       "x": {
-        "handle": "AngelicaJkpg",
-        "last_post": "2026-01-28T21:48:01+00:00"
+        "handle": "andrinewinther",
+        "last_post": null
       },
+      "bluesky": {
+        "handle": "andrinewinther.bsky.social",
+        "last_post": "2025-09-16T13:45:16.207Z"
+      },
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q141505205",
+    "name": "Anfal Mahdi",
+    "party": "Vänsterpartiet",
+    "last_check": null,
+    "social": {
+      "x": null,
       "bluesky": null,
       "mastodon": null
     }
@@ -288,22 +352,8 @@
     }
   },
   {
-    "id": "Q4766168",
-    "name": "Ann-Charlotte Hammar Johnsson",
-    "party": "Moderaterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
-    "social": {
-      "x": {
-        "handle": "ACHammar",
-        "last_post": "2025-11-04T20:29:05+00:00"
-      },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
     "id": "Q71133291",
-    "name": "Ann-Christine From",
+    "name": "Ann-Christine Frohm",
     "party": "Sverigedemokraterna",
     "last_check": "2026-02-01T16:34:48.133401+00:00",
     "social": {
@@ -330,20 +380,6 @@
     }
   },
   {
-    "id": "Q71131299",
-    "name": "Ann-Sofie Lifvenhage",
-    "party": "Moderaterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
-    "social": {
-      "x": {
-        "handle": "lifvenhage",
-        "last_post": "2016-11-09T08:15:17+00:00"
-      },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
     "id": "Q114031212",
     "name": "Anna Lasses",
     "party": "Centerpartiet",
@@ -358,20 +394,14 @@
     }
   },
   {
-    "id": "Q27107494",
-    "name": "Anna Vikström",
-    "party": "Socialdemokraterna",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
+    "id": "Q124334755",
+    "name": "Anna Vedin",
+    "party": "Moderaterna",
+    "last_check": null,
     "social": {
-      "x": {
-        "handle": "AnnaVikstrom",
-        "last_post": "2026-01-31T12:29:39+00:00"
-      },
+      "x": null,
       "bluesky": null,
-      "mastodon": {
-        "handle": "annavikstrom@mastodon.nu",
-        "last_post": "2023-03-01T06:00:03.535Z"
-      }
+      "mastodon": null
     }
   },
   {
@@ -390,7 +420,7 @@
   },
   {
     "id": "Q114772539",
-    "name": "Anna af Sillèn",
+    "name": "Anna af Sillén",
     "party": "Moderaterna",
     "last_check": "2026-02-01T16:34:48.133401+00:00",
     "social": {
@@ -428,17 +458,6 @@
     }
   },
   {
-    "id": "Q114031262",
-    "name": "Anna-Lena Hedberg",
-    "party": "Sverigedemokraterna",
-    "last_check": null,
-    "social": {
-      "x": null,
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
     "id": "Q99541757",
     "name": "Anne-Li Sjölund",
     "party": "Centerpartiet",
@@ -453,10 +472,21 @@
     }
   },
   {
+    "id": "Q141527863",
+    "name": "Annelie Hastig Olsson",
+    "party": "Moderaterna",
+    "last_check": null,
+    "social": {
+      "x": null,
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
     "id": "Q18242588",
     "name": "Annika Hirvonen",
     "party": "Miljöpartiet",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
     "social": {
       "x": {
         "handle": "AnnikaHirvonen",
@@ -465,23 +495,6 @@
       "bluesky": {
         "handle": "annikahirvonen.bsky.social",
         "last_post": null
-      },
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q4980750",
-    "name": "Annika Strandhäll",
-    "party": "Socialdemokraterna",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
-    "social": {
-      "x": {
-        "handle": "strandhall",
-        "last_post": "2026-01-31T15:13:08+00:00"
-      },
-      "bluesky": {
-        "handle": "annikastrandhall.bsky.social",
-        "last_post": "2025-03-26T08:15:07.198Z"
       },
       "mastodon": null
     }
@@ -537,6 +550,17 @@
     }
   },
   {
+    "id": "Q118591652",
+    "name": "Arwin Sohrabi",
+    "party": "Socialdemokraterna",
+    "last_check": null,
+    "social": {
+      "x": null,
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
     "id": "Q61122062",
     "name": "Aylin Nouri",
     "party": "Socialdemokraterna",
@@ -576,6 +600,31 @@
     }
   },
   {
+    "id": "Q141507832",
+    "name": "Banesa Martinez Roldán",
+    "party": "Vänsterpartiet",
+    "last_check": null,
+    "social": {
+      "x": null,
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q115110453",
+    "name": "Bassem Nasr",
+    "party": "Miljöpartiet",
+    "last_check": null,
+    "social": {
+      "x": {
+        "handle": "bassem040",
+        "last_post": null
+      },
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
     "id": "Q98271639",
     "name": "Bengt Nording",
     "party": "Centerpartiet",
@@ -598,6 +647,31 @@
     }
   },
   {
+    "id": "Q429001",
+    "name": "Birgitta Ohlsson Klamberg",
+    "party": "Liberalerna",
+    "last_check": null,
+    "social": {
+      "x": {
+        "handle": "birgittaohlsson",
+        "last_post": null
+      },
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q141509786",
+    "name": "Birte Sandberg",
+    "party": "Centerpartiet",
+    "last_check": null,
+    "social": {
+      "x": null,
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
     "id": "Q4919772",
     "name": "Björn Söder",
     "party": "Sverigedemokraterna",
@@ -612,17 +686,6 @@
     }
   },
   {
-    "id": "Q114031244",
-    "name": "Björn Tidland",
-    "party": "Sverigedemokraterna",
-    "last_check": null,
-    "social": {
-      "x": null,
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
     "id": "Q20156222",
     "name": "Björn Wiechel",
     "party": "Socialdemokraterna",
@@ -632,17 +695,6 @@
         "handle": "Bjorn_Wiechel",
         "last_post": "2026-01-31T12:04:27+00:00"
       },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q132863297",
-    "name": "Blåvitt Elofsson",
-    "party": "Socialdemokraterna",
-    "last_check": null,
-    "social": {
-      "x": null,
       "bluesky": null,
       "mastodon": null
     }
@@ -687,23 +739,20 @@
     }
   },
   {
-    "id": "Q4940994",
-    "name": "Camilla Brunsberg",
-    "party": "Moderaterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "id": "Q22923559",
+    "name": "Camilla Hansén",
+    "party": "Miljöpartiet",
+    "last_check": null,
     "social": {
-      "x": {
-        "handle": "brunsberg",
-        "last_post": "2025-03-26T07:36:31+00:00"
-      },
+      "x": null,
       "bluesky": null,
       "mastodon": null
     }
   },
   {
-    "id": "Q22923559",
-    "name": "Camilla Hansén",
-    "party": "Miljöpartiet",
+    "id": "Q29059703",
+    "name": "Camilla Mårtensen",
+    "party": "Liberalerna",
     "last_check": null,
     "social": {
       "x": null,
@@ -723,30 +772,16 @@
     }
   },
   {
-    "id": "Q57168837",
-    "name": "Carina Ödebrink",
-    "party": "Socialdemokraterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "id": "Q109610564",
+    "name": "Carina Örgård",
+    "party": "Vänsterpartiet",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
     "social": {
-      "x": {
-        "handle": "carinaodebrink",
-        "last_post": "2026-01-22T17:55:51+00:00"
+      "x": null,
+      "bluesky": {
+        "handle": "carinaorgard.bsky.social",
+        "last_post": null
       },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q114031240",
-    "name": "Carita Boulwén",
-    "party": "Sverigedemokraterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
-    "social": {
-      "x": {
-        "handle": "CBoulwen",
-        "last_post": "2023-01-01T23:32:10+00:00"
-      },
-      "bluesky": null,
       "mastodon": null
     }
   },
@@ -762,15 +797,12 @@
     }
   },
   {
-    "id": "Q3374751",
-    "name": "Caroline Helmersson Olsson",
-    "party": "Socialdemokraterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "id": "Q123397557",
+    "name": "Carl-Wiktor Svensson",
+    "party": "Kristdemokraterna",
+    "last_check": null,
     "social": {
-      "x": {
-        "handle": "Charoline",
-        "last_post": "2009-04-01T07:22:18+00:00"
-      },
+      "x": null,
       "bluesky": null,
       "mastodon": null
     }
@@ -784,6 +816,31 @@
       "x": {
         "handle": "CHogstrom",
         "last_post": "2026-01-20T17:32:34+00:00"
+      },
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q16467579",
+    "name": "Caroline Schmidt",
+    "party": "Centerpartiet",
+    "last_check": null,
+    "social": {
+      "x": null,
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q137212471",
+    "name": "Caroline Täljeblad",
+    "party": "Vänsterpartiet",
+    "last_check": null,
+    "social": {
+      "x": {
+        "handle": "ctaljeblad",
+        "last_post": null
       },
       "bluesky": null,
       "mastodon": null
@@ -812,9 +869,9 @@
     }
   },
   {
-    "id": "Q131732978",
-    "name": "Cecilia Gustafsson",
-    "party": "Moderaterna",
+    "id": "Q141527604",
+    "name": "Cecilia Prins",
+    "party": "Liberalerna",
     "last_check": null,
     "social": {
       "x": null,
@@ -823,15 +880,12 @@
     }
   },
   {
-    "id": "Q114031236",
-    "name": "Cecilia Rönn",
-    "party": "Liberalerna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "id": "Q4940700",
+    "name": "Charlotte Broberg",
+    "party": null,
+    "last_check": null,
     "social": {
-      "x": {
-        "handle": "ceciliaronn",
-        "last_post": "2026-01-29T14:33:58+00:00"
-      },
+      "x": null,
       "bluesky": null,
       "mastodon": null
     }
@@ -851,31 +905,6 @@
     }
   },
   {
-    "id": "Q71455806",
-    "name": "Charlotte Quensel",
-    "party": "Sverigedemokraterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
-    "social": {
-      "x": {
-        "handle": "cquensel",
-        "last_post": "2022-10-11T08:13:11+00:00"
-      },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q131732964",
-    "name": "Chris Dahlqvist",
-    "party": "Sverigedemokraterna",
-    "last_check": null,
-    "social": {
-      "x": null,
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
     "id": "Q27750419",
     "name": "Christian Carlsson",
     "party": "Kristdemokraterna",
@@ -885,17 +914,6 @@
         "handle": "christianckd",
         "last_post": "2026-02-01T10:47:05+00:00"
       },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q129689061",
-    "name": "Christian Lindefjärd",
-    "party": "Sverigedemokraterna",
-    "last_check": null,
-    "social": {
-      "x": null,
       "bluesky": null,
       "mastodon": null
     }
@@ -918,7 +936,7 @@
     "id": "Q57168740",
     "name": "Ciczie Weidby",
     "party": "Vänsterpartiet",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
     "social": {
       "x": {
         "handle": "ciczie",
@@ -928,6 +946,17 @@
         "handle": "ciczie.bsky.social",
         "last_post": "2025-08-29T14:13:11.003Z"
       },
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q104215826",
+    "name": "Cilla Dahl Andersson",
+    "party": "Socialdemokraterna",
+    "last_check": null,
+    "social": {
+      "x": null,
+      "bluesky": null,
       "mastodon": null
     }
   },
@@ -974,6 +1003,23 @@
     }
   },
   {
+    "id": "Q23916054",
+    "name": "Daniel Bernmar",
+    "party": "Vänsterpartiet",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
+    "social": {
+      "x": {
+        "handle": "DanielBernmar",
+        "last_post": null
+      },
+      "bluesky": {
+        "handle": "danielbernmar.bsky.social",
+        "last_post": "2026-09-10T11:24:13.261Z"
+      },
+      "mastodon": null
+    }
+  },
+  {
     "id": "Q18600515",
     "name": "Daniel Bäckström",
     "party": "Centerpartiet",
@@ -991,7 +1037,7 @@
     "id": "Q5798982",
     "name": "Daniel Helldén",
     "party": "Miljöpartiet",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
     "social": {
       "x": {
         "handle": "DanielHellden",
@@ -999,7 +1045,7 @@
       },
       "bluesky": {
         "handle": "helldendaniel.bsky.social",
-        "last_post": "2026-04-29T18:52:13.563Z"
+        "last_post": "2026-11-29T16:21:13.541Z"
       },
       "mastodon": {
         "handle": "danielhellden@mastodon.nu",
@@ -1008,9 +1054,9 @@
     }
   },
   {
-    "id": "Q114031267",
-    "name": "Daniel Persson",
-    "party": "Sverigedemokraterna",
+    "id": "Q141505157",
+    "name": "Daniel Lyckestam",
+    "party": "Moderaterna",
     "last_check": null,
     "social": {
       "x": null,
@@ -1019,27 +1065,10 @@
     }
   },
   {
-    "id": "Q18245374",
-    "name": "Daniel Riazat",
-    "party": null,
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
-    "social": {
-      "x": {
-        "handle": "danielriazat",
-        "last_post": "closed"
-      },
-      "bluesky": {
-        "handle": "danielriazat.bsky.social",
-        "last_post": "2025-10-05T10:31:19.362Z"
-      },
-      "mastodon": null
-    }
-  },
-  {
     "id": "Q114030385",
     "name": "Daniel Vencu Velasquez Castro",
     "party": "Socialdemokraterna",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
     "social": {
       "x": {
         "handle": "VencuVelasquez",
@@ -1049,6 +1078,17 @@
         "handle": "danielvencu.bsky.social",
         "last_post": "2024-12-07T20:52:56.060Z"
       },
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q141510796",
+    "name": "David Höglund Velasquez",
+    "party": "Vänsterpartiet",
+    "last_check": null,
+    "social": {
+      "x": null,
+      "bluesky": null,
       "mastodon": null
     }
   },
@@ -1078,6 +1118,17 @@
     }
   },
   {
+    "id": "Q125932004",
+    "name": "Denice Westerberg",
+    "party": "Sverigedemokraterna",
+    "last_check": null,
+    "social": {
+      "x": null,
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
     "id": "Q71465386",
     "name": "Denis Begic",
     "party": "Socialdemokraterna",
@@ -1087,6 +1138,17 @@
         "handle": "dennisbegic",
         "last_post": "closed"
       },
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q114349586",
+    "name": "Dennis Alvdén",
+    "party": null,
+    "last_check": null,
+    "social": {
+      "x": null,
       "bluesky": null,
       "mastodon": null
     }
@@ -1106,20 +1168,6 @@
     }
   },
   {
-    "id": "Q114031243",
-    "name": "Dženan Cišija",
-    "party": "Socialdemokraterna",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
-    "social": {
-      "x": null,
-      "bluesky": {
-        "handle": "dzeno.bsky.social",
-        "last_post": null
-      },
-      "mastodon": null
-    }
-  },
-  {
     "id": "Q6071900",
     "name": "Edward Riedl",
     "party": "Moderaterna",
@@ -1134,15 +1182,37 @@
     }
   },
   {
-    "id": "Q114772424",
-    "name": "Elin Nilsson",
-    "party": "Liberalerna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "id": "Q141503821",
+    "name": "Elias Aguirre Hammarlund",
+    "party": "Socialdemokraterna",
+    "last_check": null,
     "social": {
       "x": {
-        "handle": "nilsson_elin_",
-        "last_post": "2026-01-23T16:54:53+00:00"
+        "handle": "AguirreElias_",
+        "last_post": null
       },
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q141527533",
+    "name": "Elin Andersson",
+    "party": "Liberalerna",
+    "last_check": null,
+    "social": {
+      "x": null,
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q141597128",
+    "name": "Elin Hjelmestam",
+    "party": null,
+    "last_check": null,
+    "social": {
+      "x": null,
       "bluesky": null,
       "mastodon": null
     }
@@ -1151,7 +1221,7 @@
     "id": "Q4974920",
     "name": "Elisabeth Thand Ringqvist",
     "party": "Centerpartiet",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
     "social": {
       "x": {
         "handle": "elisabethtr",
@@ -1165,42 +1235,64 @@
     }
   },
   {
-    "id": "Q4957570",
-    "name": "Ellen Juntti",
+    "id": "Q112116318",
+    "name": "Elise Ryder Wikén",
     "party": "Moderaterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "last_check": null,
+    "social": {
+      "x": null,
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q125929408",
+    "name": "Emil Eneblad",
+    "party": "Sverigedemokraterna",
+    "last_check": null,
+    "social": {
+      "x": null,
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q5820537",
+    "name": "Emil Högberg",
+    "party": "Socialdemokraterna",
+    "last_check": null,
     "social": {
       "x": {
-        "handle": "EllenJuntti",
-        "last_post": "2026-01-22T14:28:52+00:00"
+        "handle": "hogbergemil",
+        "last_post": null
       },
       "bluesky": null,
       "mastodon": null
     }
   },
   {
-    "id": "Q98545439",
-    "name": "Elsa Widding",
-    "party": null,
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "id": "Q141506170",
+    "name": "Emma Altenhammar",
+    "party": "Sverigedemokraterna",
+    "last_check": null,
     "social": {
       "x": {
-        "handle": "ElsaWidding",
-        "last_post": "2026-01-23T12:53:11+00:00"
+        "handle": "me4emme",
+        "last_post": null
       },
       "bluesky": null,
       "mastodon": null
     }
   },
   {
-    "id": "Q104214592",
-    "name": "Emma Ahlström Köster",
-    "party": "Moderaterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "id": "Q141503826",
+    "name": "Emma Brihall",
+    "party": "Centerpartiet",
+    "last_check": null,
     "social": {
       "x": {
-        "handle": "Emmaakoster",
-        "last_post": "2026-01-16T16:16:18+00:00"
+        "handle": "emmabrihall",
+        "last_post": null
       },
       "bluesky": null,
       "mastodon": null
@@ -1215,6 +1307,20 @@
       "x": {
         "handle": "emmanohren",
         "last_post": "2024-05-07T12:59:26+00:00"
+      },
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q141507450",
+    "name": "Emmy Ahlstedt",
+    "party": "Centerpartiet",
+    "last_check": null,
+    "social": {
+      "x": {
+        "handle": "EmmyStrmberg",
+        "last_post": null
       },
       "bluesky": null,
       "mastodon": null
@@ -1254,15 +1360,12 @@
     }
   },
   {
-    "id": "Q114031238",
-    "name": "Erik Hellsborn",
-    "party": "Sverigedemokraterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "id": "Q141506864",
+    "name": "Erik Nygårds",
+    "party": "Liberalerna",
+    "last_check": null,
     "social": {
-      "x": {
-        "handle": "EHellsborn",
-        "last_post": "2026-02-01T15:21:05+00:00"
-      },
+      "x": null,
       "bluesky": null,
       "mastodon": null
     }
@@ -1307,6 +1410,17 @@
     }
   },
   {
+    "id": "Q141664520",
+    "name": "Filip Reinhag",
+    "party": "Socialdemokraterna",
+    "last_check": null,
+    "social": {
+      "x": null,
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
     "id": "Q47506077",
     "name": "Fredrik Ahlstedt",
     "party": "Moderaterna",
@@ -1317,6 +1431,23 @@
         "last_post": "2026-02-01T15:38:34+00:00"
       },
       "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q99528690",
+    "name": "Fredrik Kärrholm",
+    "party": "Moderaterna",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
+    "social": {
+      "x": {
+        "handle": "FredrikKarrholm",
+        "last_post": null
+      },
+      "bluesky": {
+        "handle": "karrholm.bsky.social",
+        "last_post": "2023-11-24T23:21:45.750Z"
+      },
       "mastodon": null
     }
   },
@@ -1338,7 +1469,7 @@
     "id": "Q5966830",
     "name": "Fredrik Lundh Sammeli",
     "party": "Socialdemokraterna",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
     "social": {
       "x": {
         "handle": "lundhsammeli",
@@ -1347,23 +1478,6 @@
       "bluesky": {
         "handle": "lundhsammeli.bsky.social",
         "last_post": "2023-12-20T07:41:12.389Z"
-      },
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q3675520",
-    "name": "Fredrik Malm",
-    "party": "Liberalerna",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
-    "social": {
-      "x": {
-        "handle": "FredrikMalm",
-        "last_post": "2025-11-27T04:42:48+00:00"
-      },
-      "bluesky": {
-        "handle": "fredrikmalm.bsky.social",
-        "last_post": "2025-11-25T17:39:50.140Z"
       },
       "mastodon": null
     }
@@ -1383,57 +1497,43 @@
     }
   },
   {
-    "id": "Q4940950",
-    "name": "Gudrun Brunegård",
-    "party": "Kristdemokraterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
-    "social": {
-      "x": {
-        "handle": "gudrunbrunegard",
-        "last_post": "2026-01-31T16:04:42+00:00"
-      },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q101093736",
-    "name": "Gudrun Nordborg",
+    "id": "Q116141921",
+    "name": "Frida Tånghag",
     "party": "Vänsterpartiet",
     "last_check": null,
     "social": {
-      "x": null,
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q3674337",
-    "name": "Gulan Avci",
-    "party": "Liberalerna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
-    "social": {
       "x": {
-        "handle": "GulanAvci",
-        "last_post": "2026-01-30T07:08:12+00:00"
-      },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q3374499",
-    "name": "Gunilla Carlsson",
-    "party": "Socialdemokraterna",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
-    "social": {
-      "x": {
-        "handle": "kulturgunilla",
-        "last_post": "2023-12-07T09:33:47+00:00"
-      },
-      "bluesky": {
-        "handle": "CarlssonSwe@respublicae.eu",
+        "handle": "Tanghag",
         "last_post": null
+      },
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q141515155",
+    "name": "Gunilla Gomér",
+    "party": "Sverigedemokraterna",
+    "last_check": null,
+    "social": {
+      "x": {
+        "handle": "GunillaGomer",
+        "last_post": null
+      },
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q5564514",
+    "name": "Gurgîn Bakircioglu",
+    "party": "Miljöpartiet",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
+    "social": {
+      "x": null,
+      "bluesky": {
+        "handle": "gurgin.se",
+        "last_post": "2026-11-30T11:14:46.850Z"
       },
       "mastodon": null
     }
@@ -1442,7 +1542,7 @@
     "id": "Q5620978",
     "name": "Gustaf Göthberg",
     "party": "Moderaterna",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
     "social": {
       "x": {
         "handle": "gustafgothberg",
@@ -1470,7 +1570,7 @@
     "id": "Q57168756",
     "name": "Hanna Gunnarsson",
     "party": "Vänsterpartiet",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
     "social": {
       "x": {
         "handle": "gunnarssonhanna",
@@ -1478,15 +1578,37 @@
       },
       "bluesky": {
         "handle": "gunnarssonhanna.bsky.social",
-        "last_post": "2026-04-30T16:23:33.165Z"
+        "last_post": "2026-11-25T13:27:15.347Z"
       },
       "mastodon": null
     }
   },
   {
-    "id": "Q19977330",
-    "name": "Hanna Westerén",
-    "party": "Socialdemokraterna",
+    "id": "Q132559401",
+    "name": "Hanna Lindqvist",
+    "party": "Miljöpartiet",
+    "last_check": null,
+    "social": {
+      "x": null,
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q141509984",
+    "name": "Hanna Netterberg",
+    "party": "Moderaterna",
+    "last_check": null,
+    "social": {
+      "x": null,
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q141510153",
+    "name": "Hanna Schölander",
+    "party": "Liberalerna",
     "last_check": null,
     "social": {
       "x": null,
@@ -1509,65 +1631,12 @@
     }
   },
   {
-    "id": "Q5707578",
-    "name": "Hans Ekström",
-    "party": "Socialdemokraterna",
+    "id": "Q141513067",
+    "name": "Hawar Asaiesh",
+    "party": "Vänsterpartiet",
     "last_check": null,
     "social": {
       "x": null,
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q4940303",
-    "name": "Helena Bouveng",
-    "party": "Moderaterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
-    "social": {
-      "x": {
-        "handle": "helenabouveng",
-        "last_post": "2020-02-26T17:04:24+00:00"
-      },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q57168729",
-    "name": "Helena Gellerman",
-    "party": "Liberalerna",
-    "last_check": null,
-    "social": {
-      "x": null,
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q4962331",
-    "name": "Helena Lindahl",
-    "party": "Centerpartiet",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
-    "social": {
-      "x": {
-        "handle": "FrkLindahl",
-        "last_post": "2010-05-28T14:05:57+00:00"
-      },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q65130310",
-    "name": "Helena Storckenfeldt",
-    "party": "Moderaterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
-    "social": {
-      "x": {
-        "handle": "HelenaAntoni1",
-        "last_post": null
-      },
       "bluesky": null,
       "mastodon": null
     }
@@ -1581,31 +1650,6 @@
       "x": {
         "handle": "centerHelena",
         "last_post": "2023-08-21T15:41:22+00:00"
-      },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q4970787",
-    "name": "Helene Odenjung",
-    "party": "Liberalerna",
-    "last_check": null,
-    "social": {
-      "x": null,
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q3374237",
-    "name": "Helén Pettersson",
-    "party": "Socialdemokraterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
-    "social": {
-      "x": {
-        "handle": "hepe",
-        "last_post": "2026-01-30T09:17:40+00:00"
       },
       "bluesky": null,
       "mastodon": null
@@ -1643,7 +1687,7 @@
     "id": "Q18246258",
     "name": "Håkan Svenneling",
     "party": "Vänsterpartiet",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
     "social": {
       "x": {
         "handle": "hsvenneling",
@@ -1651,7 +1695,7 @@
       },
       "bluesky": {
         "handle": "hsvenneling.bsky.social",
-        "last_post": "2026-04-13T13:06:34.851Z"
+        "last_post": "2026-11-13T07:57:48.979Z"
       },
       "mastodon": {
         "handle": "hsvenneling@mastodon.nu",
@@ -1668,20 +1712,6 @@
       "x": {
         "handle": "idadrougge",
         "last_post": "2026-01-15T10:44:01+00:00"
-      },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q30035685",
-    "name": "Ida Ekeroth",
-    "party": "Socialdemokraterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
-    "social": {
-      "x": {
-        "handle": "idaekeroth",
-        "last_post": "2026-01-19T06:15:21+00:00"
       },
       "bluesky": null,
       "mastodon": null
@@ -1716,23 +1746,9 @@
     }
   },
   {
-    "id": "Q4981700",
-    "name": "Ilona Szatmári Waldau",
-    "party": "Vänsterpartiet",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
-    "social": {
-      "x": {
-        "handle": "IlonaWaldau",
-        "last_post": "2025-07-09T10:34:25+00:00"
-      },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q96324321",
-    "name": "Inga-Lill Sjöblom",
-    "party": "Socialdemokraterna",
+    "id": "Q141507053",
+    "name": "Ida Kors",
+    "party": "Sverigedemokraterna",
     "last_check": null,
     "social": {
       "x": null,
@@ -1741,15 +1757,26 @@
     }
   },
   {
-    "id": "Q4970595",
-    "name": "Ingela Nylund Watz",
+    "id": "Q16160202",
+    "name": "Ilan De Basso",
     "party": "Socialdemokraterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "last_check": null,
     "social": {
       "x": {
-        "handle": "NylundWatz",
-        "last_post": "2024-10-28T15:44:59+00:00"
+        "handle": "ilandebasso",
+        "last_post": null
       },
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q114975385",
+    "name": "Ilyas Hassan",
+    "party": "Vänsterpartiet",
+    "last_check": null,
+    "social": {
+      "x": null,
       "bluesky": null,
       "mastodon": null
     }
@@ -1769,15 +1796,12 @@
     }
   },
   {
-    "id": "Q114031270",
-    "name": "Isabell Mixter",
-    "party": "Vänsterpartiet",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "id": "Q141527458",
+    "name": "Ingrid Andreae",
+    "party": "Socialdemokraterna",
+    "last_check": null,
     "social": {
-      "x": {
-        "handle": "isabellmixter",
-        "last_post": "2025-01-20T07:36:00+00:00"
-      },
+      "x": null,
       "bluesky": null,
       "mastodon": null
     }
@@ -1800,7 +1824,7 @@
     "id": "Q114031218",
     "name": "Jacob Risberg",
     "party": "Miljöpartiet",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
     "social": {
       "x": {
         "handle": "KlimatJacob",
@@ -1814,55 +1838,10 @@
     }
   },
   {
-    "id": "Q108059200",
-    "name": "Jakob Olofsgård",
-    "party": "Liberalerna",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
-    "social": {
-      "x": {
-        "handle": "jakobolofsgard",
-        "last_post": "closed"
-      },
-      "bluesky": {
-        "handle": "jakobolofsgard.bsky.social",
-        "last_post": "2024-12-07T20:34:57.254Z"
-      },
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q30035682",
-    "name": "Jamal El-Haj",
-    "party": null,
-    "last_check": null,
-    "social": {
-      "x": null,
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q1681740",
-    "name": "Jan Ericson",
-    "party": "Moderaterna",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
-    "social": {
-      "x": {
-        "handle": "Ericson_ubbhult",
-        "last_post": "2026-02-01T13:53:04+00:00"
-      },
-      "bluesky": {
-        "handle": "ericsoniubbhult.bsky.social",
-        "last_post": "2025-01-16T19:37:51.557Z"
-      },
-      "mastodon": null
-    }
-  },
-  {
     "id": "Q58365776",
     "name": "Jan Riise",
     "party": "Miljöpartiet",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
     "social": {
       "x": {
         "handle": "RiiseJan",
@@ -1890,6 +1869,17 @@
     }
   },
   {
+    "id": "Q141527591",
+    "name": "Jennie Bergius Eriksson",
+    "party": "Moderaterna",
+    "last_check": null,
+    "social": {
+      "x": null,
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
     "id": "Q4563096",
     "name": "Jennie Nilsson",
     "party": "Socialdemokraterna",
@@ -1904,16 +1894,16 @@
     }
   },
   {
-    "id": "Q114867560",
-    "name": "Jennie Wernäng",
-    "party": "Moderaterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "id": "Q141527519",
+    "name": "Jennifer Merelaid Hankins",
+    "party": "Vänsterpartiet",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
     "social": {
-      "x": {
-        "handle": "jenniewer",
-        "last_post": "2025-04-09T12:46:27+00:00"
+      "x": null,
+      "bluesky": {
+        "handle": "merelaidhankins.bsky.social",
+        "last_post": "2025-02-19T20:15:49.355Z"
       },
-      "bluesky": null,
       "mastodon": null
     }
   },
@@ -1957,15 +1947,12 @@
     }
   },
   {
-    "id": "Q57168784",
-    "name": "Jessica Wetterling",
-    "party": "Vänsterpartiet",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "id": "Q114965717",
+    "name": "Jim Svensk Larm",
+    "party": "Sverigedemokraterna",
+    "last_check": null,
     "social": {
-      "x": {
-        "handle": "JesWetterling",
-        "last_post": "2025-03-28T22:46:32+00:00"
-      },
+      "x": null,
       "bluesky": null,
       "mastodon": null
     }
@@ -1980,17 +1967,6 @@
         "handle": "jimmieakesson",
         "last_post": "2026-01-26T09:53:41+00:00"
       },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q18246207",
-    "name": "Jimmy Ståhl",
-    "party": "Sverigedemokraterna",
-    "last_check": null,
-    "social": {
-      "x": null,
       "bluesky": null,
       "mastodon": null
     }
@@ -2077,9 +2053,9 @@
     }
   },
   {
-    "id": "Q4563305",
-    "name": "Johan Löfstrand",
-    "party": "Socialdemokraterna",
+    "id": "Q141502870",
+    "name": "Johan Tireland",
+    "party": "Sverigedemokraterna",
     "last_check": null,
     "social": {
       "x": null,
@@ -2097,6 +2073,17 @@
         "handle": "joharald",
         "last_post": "2023-08-22T14:06:43+00:00"
       },
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q141599916",
+    "name": "Johanna Holmdahl",
+    "party": "Kristdemokraterna",
+    "last_check": null,
+    "social": {
+      "x": null,
       "bluesky": null,
       "mastodon": null
     }
@@ -2130,26 +2117,15 @@
     }
   },
   {
-    "id": "Q50353136",
-    "name": "John Widegren",
-    "party": "Moderaterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
-    "social": {
-      "x": {
-        "handle": "JohnWidegren",
-        "last_post": "2022-09-09T11:46:51+00:00"
-      },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
     "id": "Q114031274",
     "name": "Johnny Svedin",
     "party": "Sverigedemokraterna",
     "last_check": null,
     "social": {
-      "x": null,
+      "x": {
+        "handle": "Johnny_M_Svedin",
+        "last_post": null
+      },
       "bluesky": null,
       "mastodon": null
     }
@@ -2164,6 +2140,31 @@
         "handle": "jonandsd",
         "last_post": "2026-01-27T11:28:56+00:00"
       },
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q141538441",
+    "name": "Jonas Cronert",
+    "party": "Socialdemokraterna",
+    "last_check": null,
+    "social": {
+      "x": {
+        "handle": "Cronert",
+        "last_post": "closed"
+      },
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q141503052",
+    "name": "Jonas Lindberg",
+    "party": "Vänsterpartiet",
+    "last_check": null,
+    "social": {
+      "x": null,
       "bluesky": null,
       "mastodon": null
     }
@@ -2211,6 +2212,17 @@
     }
   },
   {
+    "id": "Q141505026",
+    "name": "Julia Algotsson",
+    "party": "Centerpartiet",
+    "last_check": null,
+    "social": {
+      "x": null,
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
     "id": "Q4959972",
     "name": "Julia Kronlid",
     "party": "Sverigedemokraterna",
@@ -2228,7 +2240,7 @@
     "id": "Q4988619",
     "name": "Jytte Guteland",
     "party": "Socialdemokraterna",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
     "social": {
       "x": {
         "handle": "JytteGuteland",
@@ -2237,7 +2249,7 @@
       "bluesky": null,
       "mastodon": {
         "handle": "JytteGuteland@respublicae.eu",
-        "last_post": "2024-02-04T09:12:28.133Z"
+        "last_post": null
       }
     }
   },
@@ -2256,20 +2268,6 @@
     }
   },
   {
-    "id": "Q71545861",
-    "name": "Jörgen Grubb",
-    "party": "Sverigedemokraterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
-    "social": {
-      "x": {
-        "handle": "GrubbJorgen",
-        "last_post": "2025-07-27T15:17:34+00:00"
-      },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
     "id": "Q56923131",
     "name": "Kadir Kasirga",
     "party": "Socialdemokraterna",
@@ -2281,26 +2279,6 @@
       },
       "bluesky": null,
       "mastodon": null
-    }
-  },
-  {
-    "id": "Q114031261",
-    "name": "Kajsa Fredholm",
-    "party": "Vänsterpartiet",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
-    "social": {
-      "x": {
-        "handle": "fredholmkajsa",
-        "last_post": "2026-01-29T20:35:01+00:00"
-      },
-      "bluesky": {
-        "handle": "kajsafredholm.bsky.social",
-        "last_post": "2026-03-30T15:36:34.949Z"
-      },
-      "mastodon": {
-        "handle": "kajsafredholm@mastodon.social",
-        "last_post": "2026-04-18T12:43:47.774Z"
-      }
     }
   },
   {
@@ -2329,24 +2307,10 @@
     }
   },
   {
-    "id": "Q18245556",
-    "name": "Karin Rågsjö",
-    "party": "Vänsterpartiet",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
-    "social": {
-      "x": {
-        "handle": "ragsjo",
-        "last_post": "2023-10-17T07:52:05+00:00"
-      },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
     "id": "Q114133361",
     "name": "Karin Sundin",
     "party": "Socialdemokraterna",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
     "social": {
       "x": {
         "handle": "k_sundin",
@@ -2360,71 +2324,45 @@
     }
   },
   {
-    "id": "Q19976974",
-    "name": "Katarina Luhr",
-    "party": "Miljöpartiet",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
-    "social": {
-      "x": {
-        "handle": "gialuhr",
-        "last_post": "2025-12-26T14:29:34+00:00"
-      },
-      "bluesky": {
-        "handle": "gialuhr.bsky.social",
-        "last_post": "2026-04-29T16:35:40.266Z"
-      },
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q114772553",
-    "name": "Katarina Tolgfors",
-    "party": "Moderaterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
-    "social": {
-      "x": {
-        "handle": "KattisTolgfors",
-        "last_post": "2026-02-01T10:09:24+00:00"
-      },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q61103104",
-    "name": "Katja Nyberg",
-    "party": null,
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
-    "social": {
-      "x": {
-        "handle": "Katja_Nyberg",
-        "last_post": "2026-01-26T17:28:17+00:00"
-      },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q3373169",
-    "name": "Kenneth G. Forslund",
-    "party": "Socialdemokraterna",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
-    "social": {
-      "x": {
-        "handle": "KGFdirekt",
-        "last_post": "2026-01-10T08:28:28+00:00"
-      },
-      "bluesky": {
-        "handle": "kgfdirekt.bsky.social",
-        "last_post": "2026-02-23T11:07:44.852Z"
-      },
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q125258917",
-    "name": "Kent Kumpula",
+    "id": "Q141507650",
+    "name": "Karolina Widerberg",
     "party": "Sverigedemokraterna",
+    "last_check": null,
+    "social": {
+      "x": null,
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q137036632",
+    "name": "Katarina Berggren",
+    "party": "Socialdemokraterna",
+    "last_check": null,
+    "social": {
+      "x": null,
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q141527543",
+    "name": "Katarina Bosetti-Kristoffersson",
+    "party": "Socialdemokraterna",
+    "last_check": null,
+    "social": {
+      "x": {
+        "handle": "bosettikatarina",
+        "last_post": null
+      },
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q141664378",
+    "name": "Katarina Stenström Ros",
+    "party": null,
     "last_check": null,
     "social": {
       "x": null,
@@ -2447,15 +2385,12 @@
     }
   },
   {
-    "id": "Q5879681",
-    "name": "Kjell Jansson",
-    "party": "Moderaterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "id": "Q131732963",
+    "name": "Kevin Sahlin",
+    "party": "Sverigedemokraterna",
+    "last_check": null,
     "social": {
-      "x": {
-        "handle": "KjellJansson4",
-        "last_post": "2023-12-23T20:41:25+00:00"
-      },
+      "x": null,
       "bluesky": null,
       "mastodon": null
     }
@@ -2500,20 +2435,6 @@
     }
   },
   {
-    "id": "Q4968944",
-    "name": "Laila Naraghi",
-    "party": "Socialdemokraterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
-    "social": {
-      "x": {
-        "handle": "lailanaraghi",
-        "last_post": "2024-10-16T05:07:46+00:00"
-      },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
     "id": "Q21578777",
     "name": "Larry Söder",
     "party": "Kristdemokraterna",
@@ -2523,17 +2444,6 @@
         "handle": "larrysoder",
         "last_post": "2026-01-29T21:19:49+00:00"
       },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q73918460",
-    "name": "Lars Andersson",
-    "party": "Sverigedemokraterna",
-    "last_check": null,
-    "social": {
-      "x": null,
       "bluesky": null,
       "mastodon": null
     }
@@ -2553,17 +2463,6 @@
     }
   },
   {
-    "id": "Q114031225",
-    "name": "Lars Engsund",
-    "party": "Moderaterna",
-    "last_check": null,
-    "social": {
-      "x": null,
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
     "id": "Q106783058",
     "name": "Lars Isacsson",
     "party": "Socialdemokraterna",
@@ -2573,17 +2472,6 @@
         "handle": "IsacssonLars",
         "last_post": "2026-01-25T07:07:54+00:00"
       },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q96309958",
-    "name": "Lars Jilmstad",
-    "party": "Moderaterna",
-    "last_check": null,
-    "social": {
-      "x": null,
       "bluesky": null,
       "mastodon": null
     }
@@ -2600,14 +2488,14 @@
     }
   },
   {
-    "id": "Q3358494",
-    "name": "Lars Mejern Larsson",
-    "party": "Socialdemokraterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "id": "Q946818",
+    "name": "Lars Leijonborg",
+    "party": "Liberalerna",
+    "last_check": null,
     "social": {
       "x": {
-        "handle": "Mejern",
-        "last_post": "2018-01-15T20:22:35+00:00"
+        "handle": "larsleijonborg",
+        "last_post": null
       },
       "bluesky": null,
       "mastodon": null
@@ -2628,17 +2516,6 @@
     }
   },
   {
-    "id": "Q5961351",
-    "name": "Lars-Ingvar Ljungman",
-    "party": "Moderaterna",
-    "last_check": null,
-    "social": {
-      "x": null,
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
     "id": "Q18451520",
     "name": "Lawen Redar",
     "party": "Socialdemokraterna",
@@ -2646,6 +2523,20 @@
     "social": {
       "x": {
         "handle": "LawenRedar",
+        "last_post": null
+      },
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q41615610",
+    "name": "Leif Gripestam",
+    "party": "Moderaterna",
+    "last_check": null,
+    "social": {
+      "x": {
+        "handle": "Leif_Gripestam",
         "last_post": null
       },
       "bluesky": null,
@@ -2684,7 +2575,7 @@
     "id": "Q3431836",
     "name": "Lena Hallengren",
     "party": "Socialdemokraterna",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
     "social": {
       "x": {
         "handle": "lenahallengren",
@@ -2694,28 +2585,6 @@
         "handle": "lenahallengren.bsky.social",
         "last_post": "2023-12-07T17:21:50.168Z"
       },
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q114031259",
-    "name": "Lena Johansson",
-    "party": "Socialdemokraterna",
-    "last_check": null,
-    "social": {
-      "x": null,
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q137996515",
-    "name": "Lena Malm",
-    "party": "Socialdemokraterna",
-    "last_check": null,
-    "social": {
-      "x": null,
-      "bluesky": null,
       "mastodon": null
     }
   },
@@ -2762,6 +2631,20 @@
     }
   },
   {
+    "id": "Q141545269",
+    "name": "Linda Frohm",
+    "party": "Moderaterna",
+    "last_check": null,
+    "social": {
+      "x": {
+        "handle": "FrohmLinda",
+        "last_post": null
+      },
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
     "id": "Q71137014",
     "name": "Linda Lindberg",
     "party": "Sverigedemokraterna",
@@ -2770,6 +2653,20 @@
       "x": {
         "handle": "LindaLindbergs",
         "last_post": "2025-10-06T11:58:58+00:00"
+      },
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q141509926",
+    "name": "Linnea Bengtsson",
+    "party": "Vänsterpartiet",
+    "last_check": null,
+    "social": {
+      "x": {
+        "handle": "LinneaBeng38546",
+        "last_post": null
       },
       "bluesky": null,
       "mastodon": null
@@ -2790,76 +2687,75 @@
     }
   },
   {
-    "id": "Q97097437",
-    "name": "Linus Lakso",
-    "party": "Miljöpartiet",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
+    "id": "Q141545161",
+    "name": "Liselotte Forsberg",
+    "party": "Sverigedemokraterna",
+    "last_check": null,
     "social": {
-      "x": {
-        "handle": "LinusLakso",
-        "last_post": "closed"
-      },
+      "x": null,
       "bluesky": null,
-      "mastodon": {
-        "handle": "linuslakso@mastodon.nu",
-        "last_post": "2024-12-21T14:03:06.507Z"
-      }
+      "mastodon": null
     }
   },
   {
-    "id": "Q30035676",
-    "name": "Linus Sköld",
-    "party": "Socialdemokraterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "id": "Q4970253",
+    "name": "Liza-Maria Norlin",
+    "party": "Kristdemokraterna",
+    "last_check": null,
     "social": {
       "x": {
-        "handle": "lskold",
-        "last_post": "2025-03-06T23:23:49+00:00"
+        "handle": "lizamaria80",
+        "last_post": null
       },
       "bluesky": null,
       "mastodon": null
     }
   },
   {
-    "id": "Q57168752",
-    "name": "Lorena Delgado Varas",
+    "id": "Q141664385",
+    "name": "Lotta Björklund",
+    "party": "Moderaterna",
+    "last_check": null,
+    "social": {
+      "x": null,
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q141664388",
+    "name": "Lotta Högström",
     "party": null,
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
+    "last_check": null,
     "social": {
-      "x": {
-        "handle": "lorena_dv",
-        "last_post": "closed"
-      },
-      "bluesky": {
-        "handle": "lorenadelgadovaras.bsky.social",
-        "last_post": "2025-02-06T08:36:52.549Z"
-      },
+      "x": null,
+      "bluesky": null,
       "mastodon": null
     }
   },
   {
-    "id": "Q18243097",
-    "name": "Lotta Johnsson Fornarve",
-    "party": "Vänsterpartiet",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "id": "Q57168719",
+    "name": "Louise Meijer",
+    "party": "Moderaterna",
+    "last_check": null,
     "social": {
       "x": {
-        "handle": "fornarve",
-        "last_post": "2025-12-04T14:06:09+00:00"
+        "handle": "meijerlouise",
+        "last_post": null
       },
       "bluesky": null,
       "mastodon": null
     }
   },
   {
-    "id": "Q114031231",
-    "name": "Louise Eklund",
+    "id": "Q141664336",
+    "name": "Louise Minnhagen",
     "party": "Liberalerna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "last_check": null,
     "social": {
       "x": {
-        "handle": "LouEklund",
-        "last_post": "2024-06-24T14:09:51+00:00"
+        "handle": "minnlom",
+        "last_post": null
       },
       "bluesky": null,
       "mastodon": null
@@ -2891,35 +2787,10 @@
     }
   },
   {
-    "id": "Q129690000",
-    "name": "Ludvig Ceimertz",
-    "party": "Moderaterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
-    "social": {
-      "x": {
-        "handle": "LCeimertz",
-        "last_post": "2026-01-20T07:06:23+00:00"
-      },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q137212415",
-    "name": "Madeleine Atlas",
-    "party": "Centerpartiet",
-    "last_check": null,
-    "social": {
-      "x": null,
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
     "id": "Q4935873",
     "name": "Magdalena Andersson",
     "party": "Socialdemokraterna",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
     "social": {
       "x": {
         "handle": "magdandersson",
@@ -2933,15 +2804,12 @@
     }
   },
   {
-    "id": "Q58769193",
-    "name": "Magdalena Thuresson",
+    "id": "Q141593739",
+    "name": "Magdalena Hermelin",
     "party": "Moderaterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "last_check": null,
     "social": {
-      "x": {
-        "handle": "magganschroder",
-        "last_post": "2018-08-14T17:23:24+00:00"
-      },
+      "x": null,
       "bluesky": null,
       "mastodon": null
     }
@@ -2961,6 +2829,17 @@
     }
   },
   {
+    "id": "Q141507876",
+    "name": "Magnus Haara",
+    "party": "Centerpartiet",
+    "last_check": null,
+    "social": {
+      "x": null,
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
     "id": "Q5826586",
     "name": "Magnus Jacobsson",
     "party": "Kristdemokraterna",
@@ -2975,8 +2854,8 @@
     }
   },
   {
-    "id": "Q5974768",
-    "name": "Magnus Manhammar",
+    "id": "Q21717750",
+    "name": "Magnus Johansson",
     "party": "Socialdemokraterna",
     "last_check": null,
     "social": {
@@ -3022,56 +2901,20 @@
     }
   },
   {
-    "id": "Q18243244",
-    "name": "Maj Karlsson",
-    "party": "Vänsterpartiet",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
-    "social": {
-      "x": {
-        "handle": "karlsson_maj",
-        "last_post": "2024-04-13T11:29:11+00:00"
-      },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q108420017",
+    "id": "Q16162917",
     "name": "Malin Björk",
-    "party": "Centerpartiet",
-    "last_check": null,
-    "social": {
-      "x": null,
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q64404514",
-    "name": "Malin Danielsson",
-    "party": "Liberalerna",
-    "last_check": null,
+    "party": "Vänsterpartiet",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
     "social": {
       "x": {
-        "handle": "malindanielsson",
-        "last_post": "closed"
+        "handle": "MalinBjork_EU",
+        "last_post": null
       },
       "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q99527006",
-    "name": "Malin Höglund",
-    "party": "Moderaterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
-    "social": {
-      "x": {
-        "handle": "Moderatmalin",
-        "last_post": "2025-11-14T10:54:20+00:00"
-      },
-      "bluesky": null,
-      "mastodon": null
+      "mastodon": {
+        "handle": "MalinBjork_EU@respublicae.eu",
+        "last_post": null
+      }
     }
   },
   {
@@ -3082,6 +2925,20 @@
     "social": {
       "x": null,
       "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q67768885",
+    "name": "Malin Malm",
+    "party": "Socialdemokraterna",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
+    "social": {
+      "x": null,
+      "bluesky": {
+        "handle": "malinm.bsky.social",
+        "last_post": "2025-05-13T10:11:04.251Z"
+      },
       "mastodon": null
     }
   },
@@ -3097,9 +2954,9 @@
     }
   },
   {
-    "id": "Q117884595",
-    "name": "Malte Roos",
-    "party": "Miljöpartiet",
+    "id": "Q115198538",
+    "name": "Marcus Andersson",
+    "party": "Socialdemokraterna",
     "last_check": null,
     "social": {
       "x": null,
@@ -3108,15 +2965,57 @@
     }
   },
   {
-    "id": "Q4942378",
-    "name": "Margareta Cederfelt",
-    "party": "Moderaterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "id": "Q123477847",
+    "name": "Marcus Friberg",
+    "party": "Miljöpartiet",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
     "social": {
       "x": {
-        "handle": "MCederfelt",
-        "last_post": "2026-01-31T09:45:50+00:00"
+        "handle": "marcusfriberg",
+        "last_post": null
       },
+      "bluesky": {
+        "handle": "marcusfriberg.bsky.social",
+        "last_post": "2026-02-18T14:07:32.052Z"
+      },
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q141507544",
+    "name": "Marcus Fridlund",
+    "party": "Socialdemokraterna",
+    "last_check": null,
+    "social": {
+      "x": {
+        "handle": "friddlund",
+        "last_post": null
+      },
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q141597109",
+    "name": "Marcus Willershausen",
+    "party": "Liberalerna",
+    "last_check": null,
+    "social": {
+      "x": {
+        "handle": "solnasonen",
+        "last_post": null
+      },
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q113574303",
+    "name": "Maria Forsberg",
+    "party": "Vänsterpartiet",
+    "last_check": null,
+    "social": {
+      "x": null,
       "bluesky": null,
       "mastodon": null
     }
@@ -3136,9 +3035,9 @@
     }
   },
   {
-    "id": "Q18452054",
-    "name": "Marianne Fundahn",
-    "party": "Socialdemokraterna",
+    "id": "Q141509810",
+    "name": "Marianne Littke",
+    "party": "Liberalerna",
     "last_check": null,
     "social": {
       "x": null,
@@ -3186,16 +3085,16 @@
     "id": "Q105928301",
     "name": "Markus Kallifatides",
     "party": "Socialdemokraterna",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
     "social": {
       "x": null,
       "bluesky": {
         "handle": "mkallifatides.bsky.social",
-        "last_post": "2026-04-24T05:31:47.943Z"
+        "last_post": "2026-11-29T16:40:19.947Z"
       },
       "mastodon": {
         "handle": "MarkusKallifatides@mastodon.nu",
-        "last_post": "2026-04-24T05:30:49.051Z"
+        "last_post": "2026-11-29T16:40:08.965Z"
       }
     }
   },
@@ -3214,28 +3113,14 @@
     }
   },
   {
-    "id": "Q6240455",
-    "name": "Markus Wiechel",
-    "party": "Sverigedemokraterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "id": "Q59677199",
+    "name": "Martin Hallander",
+    "party": "Kristdemokraterna",
+    "last_check": null,
     "social": {
       "x": {
-        "handle": "MarkusWiechel",
-        "last_post": "2026-02-01T10:09:59+00:00"
-      },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q57168695",
-    "name": "Marléne Lund Kopparklint",
-    "party": "Moderaterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
-    "social": {
-      "x": {
-        "handle": "FruKopparklint",
-        "last_post": "2024-11-19T20:48:14+00:00"
+        "handle": "marhallander",
+        "last_post": null
       },
       "bluesky": null,
       "mastodon": null
@@ -3343,7 +3228,7 @@
     "id": "Q24701062",
     "name": "Mathias Tegnér",
     "party": "Socialdemokraterna",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
     "social": {
       "x": {
         "handle": "tegnr",
@@ -3353,6 +3238,20 @@
         "handle": "mathiastegner.bsky.social",
         "last_post": "2025-02-12T13:56:38.360Z"
       },
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q101961506",
+    "name": "Matilda Ekeblad",
+    "party": "Moderaterna",
+    "last_check": null,
+    "social": {
+      "x": {
+        "handle": "MatildaEkeblad",
+        "last_post": null
+      },
+      "bluesky": null,
       "mastodon": null
     }
   },
@@ -3367,34 +3266,6 @@
         "last_post": "2026-02-01T09:30:19+00:00"
       },
       "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q114031215",
-    "name": "Mats Arkhem",
-    "party": "Sverigedemokraterna",
-    "last_check": null,
-    "social": {
-      "x": null,
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q70994131",
-    "name": "Mats Berglund",
-    "party": "Miljöpartiet",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
-    "social": {
-      "x": {
-        "handle": "matber",
-        "last_post": "2025-10-28T13:19:53+00:00"
-      },
-      "bluesky": {
-        "handle": "berglundmats.bsky.social",
-        "last_post": "2025-04-25T20:47:27.879Z"
-      },
       "mastodon": null
     }
   },
@@ -3424,27 +3295,19 @@
     }
   },
   {
-    "id": "Q6043377",
-    "name": "Mats Persson",
-    "party": "Liberalerna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "id": "Q6092482",
+    "name": "Mats Sander",
+    "party": "Moderaterna",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
     "social": {
       "x": {
-        "handle": "matsperspektiv",
-        "last_post": "2026-01-13T07:59:07+00:00"
+        "handle": "matssander",
+        "last_post": null
       },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q57168927",
-    "name": "Mats Wiking",
-    "party": "Socialdemokraterna",
-    "last_check": null,
-    "social": {
-      "x": null,
-      "bluesky": null,
+      "bluesky": {
+        "handle": "matssander.bsky.social",
+        "last_post": "2026-11-28T16:06:58.141Z"
+      },
       "mastodon": null
     }
   },
@@ -3519,30 +3382,19 @@
     }
   },
   {
-    "id": "Q16633339",
-    "name": "Mattias Ottosson",
-    "party": "Socialdemokraterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
-    "social": {
-      "x": {
-        "handle": "mattiasotto1",
-        "last_post": "2022-11-23T17:21:59+00:00"
-      },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
     "id": "Q6223773",
     "name": "Mattias Vepsä",
     "party": "Socialdemokraterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
     "social": {
       "x": {
         "handle": "mattiasvepsa",
         "last_post": "2025-12-16T16:48:26+00:00"
       },
-      "bluesky": null,
+      "bluesky": {
+        "handle": "vepsa.bsky.social",
+        "last_post": "2025-12-02T20:12:50.337Z"
+      },
       "mastodon": null
     }
   },
@@ -3572,14 +3424,14 @@
     }
   },
   {
-    "id": "Q62745971",
-    "name": "Michael Rubbestad",
-    "party": "Sverigedemokraterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "id": "Q141527618",
+    "name": "Michael Melby",
+    "party": "Socialdemokraterna",
+    "last_check": null,
     "social": {
       "x": {
-        "handle": "rubbestad",
-        "last_post": "2024-09-18T15:03:12+00:00"
+        "handle": "melammi",
+        "last_post": null
       },
       "bluesky": null,
       "mastodon": null
@@ -3603,7 +3455,7 @@
     "id": "Q3372917",
     "name": "Mikael Damberg",
     "party": "Socialdemokraterna",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
     "social": {
       "x": {
         "handle": "mikaeldamberg",
@@ -3645,20 +3497,6 @@
     }
   },
   {
-    "id": "Q60823132",
-    "name": "Mikael Larsson",
-    "party": "Centerpartiet",
-    "last_check": null,
-    "social": {
-      "x": {
-        "handle": "1989_mikael",
-        "last_post": "closed"
-      },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
     "id": "Q6030080",
     "name": "Mikael Oscarsson",
     "party": "Kristdemokraterna",
@@ -3667,6 +3505,20 @@
       "x": {
         "handle": "MikaelOscarsson",
         "last_post": "2026-01-29T12:12:30+00:00"
+      },
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q141503807",
+    "name": "Mikael Strömberg",
+    "party": "Sverigedemokraterna",
+    "last_check": null,
+    "social": {
+      "x": {
+        "handle": "strombergmikael",
+        "last_post": null
       },
       "bluesky": null,
       "mastodon": null
@@ -3684,23 +3536,20 @@
     }
   },
   {
-    "id": "Q37013194",
-    "name": "Momodou Jallow",
-    "party": "Vänsterpartiet",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "id": "Q141503790",
+    "name": "Mohamed Abdukani",
+    "party": "Miljöpartiet",
+    "last_check": null,
     "social": {
-      "x": {
-        "handle": "Jallow_M",
-        "last_post": "2025-12-22T08:14:04+00:00"
-      },
+      "x": null,
       "bluesky": null,
       "mastodon": null
     }
   },
   {
-    "id": "Q114031228",
-    "name": "Mona Olin",
-    "party": "Sverigedemokraterna",
+    "id": "Q141510736",
+    "name": "Mohamed Abdukardir Ali",
+    "party": "Vänsterpartiet",
     "last_check": null,
     "social": {
       "x": null,
@@ -3726,7 +3575,7 @@
     "id": "Q5887217",
     "name": "Morgan Johansson",
     "party": "Socialdemokraterna",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
     "social": {
       "x": {
         "handle": "johanssonmorgan",
@@ -3754,6 +3603,31 @@
     }
   },
   {
+    "id": "Q141545138",
+    "name": "Mursal Isa",
+    "party": "Miljöpartiet",
+    "last_check": null,
+    "social": {
+      "x": {
+        "handle": "mursal_isa",
+        "last_post": null
+      },
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q141507883",
+    "name": "My Rosell",
+    "party": "Socialdemokraterna",
+    "last_check": null,
+    "social": {
+      "x": null,
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
     "id": "Q114031255",
     "name": "Nadja Awad",
     "party": "Vänsterpartiet",
@@ -3763,6 +3637,17 @@
         "handle": "AwadNadja",
         "last_post": "2025-11-13T09:35:55+00:00"
       },
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q141664400",
+    "name": "Niclas Nilsson",
+    "party": "Moderaterna",
+    "last_check": null,
+    "social": {
+      "x": null,
       "bluesky": null,
       "mastodon": null
     }
@@ -3785,7 +3670,7 @@
     "id": "Q16633140",
     "name": "Niklas Karlsson",
     "party": "Socialdemokraterna",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
     "social": {
       "x": {
         "handle": "niklaska",
@@ -3799,15 +3684,12 @@
     }
   },
   {
-    "id": "Q114031222",
-    "name": "Niklas Sigvardsson",
-    "party": "Socialdemokraterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "id": "Q141502886",
+    "name": "Nila Vikhe Patil",
+    "party": "Miljöpartiet",
+    "last_check": null,
     "social": {
-      "x": {
-        "handle": "Niklas1991",
-        "last_post": "2026-01-29T21:06:45+00:00"
-      },
+      "x": null,
       "bluesky": null,
       "mastodon": null
     }
@@ -3827,24 +3709,10 @@
     }
   },
   {
-    "id": "Q105675478",
-    "name": "Nima Gholam Ali Pour",
-    "party": "Sverigedemokraterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
-    "social": {
-      "x": {
-        "handle": "nimagap",
-        "last_post": "2026-01-31T17:47:35+00:00"
-      },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
     "id": "Q18238235",
     "name": "Nooshi Dadgostar",
     "party": "Vänsterpartiet",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
     "social": {
       "x": {
         "handle": "dadgostarnooshi",
@@ -3852,7 +3720,7 @@
       },
       "bluesky": {
         "handle": "nooshidadgostar.bsky.social",
-        "last_post": "2026-03-12T13:02:46.462Z"
+        "last_post": "2026-11-29T16:56:22.546Z"
       },
       "mastodon": {
         "handle": "nooshidadgostar@mastodon.nu",
@@ -3903,14 +3771,14 @@
     }
   },
   {
-    "id": "Q6209093",
-    "name": "Olle Thorell",
-    "party": "Socialdemokraterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "id": "Q141502840",
+    "name": "Olle Olson",
+    "party": "Moderaterna",
+    "last_check": null,
     "social": {
       "x": {
-        "handle": "Olle_Thorell",
-        "last_post": "2026-01-29T19:29:51+00:00"
+        "handle": "OlleOlsonM",
+        "last_post": null
       },
       "bluesky": null,
       "mastodon": null
@@ -3959,20 +3827,6 @@
     }
   },
   {
-    "id": "Q5577436",
-    "name": "Patrik Björck",
-    "party": "Socialdemokraterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
-    "social": {
-      "x": {
-        "handle": "patrikbjorck",
-        "last_post": "2026-01-20T00:55:26+00:00"
-      },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
     "id": "Q18243181",
     "name": "Patrik Jönsson",
     "party": "Sverigedemokraterna",
@@ -3995,26 +3849,15 @@
     }
   },
   {
-    "id": "Q21561347",
-    "name": "Patrik Lundqvist",
-    "party": "Socialdemokraterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
-    "social": {
-      "x": {
-        "handle": "insatspatrik",
-        "last_post": "2015-11-17T15:09:32+00:00"
-      },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q29041937",
-    "name": "Peder Björk",
-    "party": "Socialdemokraterna",
+    "id": "Q141503769",
+    "name": "Paul Sabo",
+    "party": "Kristdemokraterna",
     "last_check": null,
     "social": {
-      "x": null,
+      "x": {
+        "handle": "Paul_Saboo",
+        "last_post": null
+      },
       "bluesky": null,
       "mastodon": null
     }
@@ -4043,6 +3886,17 @@
         "handle": "1Perarne1",
         "last_post": "closed"
       },
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q141545206",
+    "name": "Peter Eriksson",
+    "party": "Sverigedemokraterna",
+    "last_check": null,
+    "social": {
+      "x": null,
       "bluesky": null,
       "mastodon": null
     }
@@ -4084,6 +3938,17 @@
     }
   },
   {
+    "id": "Q106783005",
+    "name": "Peter Söderström",
+    "party": "Socialdemokraterna",
+    "last_check": null,
+    "social": {
+      "x": null,
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
     "id": "Q5969317",
     "name": "Petter Löberg",
     "party": "Socialdemokraterna",
@@ -4093,17 +3958,6 @@
         "handle": "hjalmarbranting",
         "last_post": null
       },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q132863296",
-    "name": "Pia Trollehjelm",
-    "party": "Sverigedemokraterna",
-    "last_check": null,
-    "social": {
-      "x": null,
       "bluesky": null,
       "mastodon": null
     }
@@ -4123,15 +3977,29 @@
     }
   },
   {
-    "id": "Q114031248",
-    "name": "Rashid Farivar",
-    "party": "Sverigedemokraterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "id": "Q5778017",
+    "name": "Pär Gustafsson",
+    "party": "Liberalerna",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
     "social": {
       "x": {
-        "handle": "rashidfarivar",
-        "last_post": "2026-01-29T19:44:03+00:00"
+        "handle": "Gustafsson_GBG",
+        "last_post": null
       },
+      "bluesky": {
+        "handle": "gustafssongbg.bsky.social",
+        "last_post": "2025-10-19T09:11:13.156Z"
+      },
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q133884418",
+    "name": "Rasmus Elfström",
+    "party": "Centerpartiet",
+    "last_check": null,
+    "social": {
+      "x": null,
       "bluesky": null,
       "mastodon": null
     }
@@ -4190,6 +4058,31 @@
     }
   },
   {
+    "id": "Q141506883",
+    "name": "Rikard Salander",
+    "party": "Miljöpartiet",
+    "last_check": null,
+    "social": {
+      "x": null,
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q141527502",
+    "name": "Robert Andersson Hammarstrand",
+    "party": "Socialdemokraterna",
+    "last_check": null,
+    "social": {
+      "x": {
+        "handle": "RHammarstrand",
+        "last_post": null
+      },
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
     "id": "Q6024765",
     "name": "Robert Olesen",
     "party": "Socialdemokraterna",
@@ -4204,14 +4097,25 @@
     }
   },
   {
-    "id": "Q18243514",
-    "name": "Robert Stenkvist",
+    "id": "Q141502899",
+    "name": "Robin Lennartsson",
     "party": "Sverigedemokraterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "last_check": null,
+    "social": {
+      "x": null,
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q5781437",
+    "name": "Roger Haddad",
+    "party": "Liberalerna",
+    "last_check": null,
     "social": {
       "x": {
-        "handle": "robertstenkvist",
-        "last_post": "2026-02-01T09:45:48+00:00"
+        "handle": "RogerHaddadLib",
+        "last_post": null
       },
       "bluesky": null,
       "mastodon": null
@@ -4226,20 +4130,6 @@
       "x": {
         "handle": "rogerhedlund",
         "last_post": "2025-10-10T10:47:13+00:00"
-      },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q6220743",
-    "name": "Roland Utbult",
-    "party": "Kristdemokraterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
-    "social": {
-      "x": {
-        "handle": "RolandUtbult",
-        "last_post": "2025-09-25T14:26:19+00:00"
       },
       "bluesky": null,
       "mastodon": null
@@ -4268,24 +4158,10 @@
     }
   },
   {
-    "id": "Q4973765",
-    "name": "Saila Quicklund",
-    "party": "Moderaterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
-    "social": {
-      "x": {
-        "handle": "SQuicklund",
-        "last_post": "2026-01-31T14:23:29+00:00"
-      },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
     "id": "Q114031265",
     "name": "Samuel Gonzalez Westling",
     "party": "Vänsterpartiet",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
     "social": {
       "x": {
         "handle": "SamuelGonW",
@@ -4295,6 +4171,28 @@
         "handle": "samuelgw.bsky.social",
         "last_post": "2025-09-10T15:23:07.410Z"
       },
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q141511357",
+    "name": "Samuel Pettersson",
+    "party": "Socialdemokraterna",
+    "last_check": null,
+    "social": {
+      "x": null,
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q117813569",
+    "name": "Sandra Sönnergren",
+    "party": "Vänsterpartiet",
+    "last_check": null,
+    "social": {
+      "x": null,
+      "bluesky": null,
       "mastodon": null
     }
   },
@@ -4313,15 +4211,12 @@
     }
   },
   {
-    "id": "Q18448703",
-    "name": "Sanne Lennström",
-    "party": "Socialdemokraterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "id": "Q141739504",
+    "name": "Sara Fladje",
+    "party": "Moderaterna",
+    "last_check": null,
     "social": {
-      "x": {
-        "handle": "SanneEriksson88",
-        "last_post": "2014-08-18T07:55:06+00:00"
-      },
+      "x": null,
       "bluesky": null,
       "mastodon": null
     }
@@ -4341,29 +4236,12 @@
     }
   },
   {
-    "id": "Q18237754",
-    "name": "Sara-Lena Bjälkö",
-    "party": "Kristdemokraterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
-    "social": {
-      "x": {
-        "handle": "sdbjalko",
-        "last_post": "2017-09-18T19:40:35+00:00"
-      },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q26710616",
-    "name": "Serkan Köse",
+    "id": "Q141503007",
+    "name": "Sarkis Khatchadourian",
     "party": "Socialdemokraterna",
     "last_check": null,
     "social": {
-      "x": {
-        "handle": "Serkankose76",
-        "last_post": "closed"
-      },
+      "x": null,
       "bluesky": null,
       "mastodon": null
     }
@@ -4394,15 +4272,12 @@
     }
   },
   {
-    "id": "Q70407841",
-    "name": "Staffan Eklöf",
-    "party": "Sverigedemokraterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "id": "Q141600242",
+    "name": "Sophia Granswed Baat",
+    "party": null,
+    "last_check": null,
     "social": {
-      "x": {
-        "handle": "StaffanEklof",
-        "last_post": "2015-05-29T22:05:27+00:00"
-      },
+      "x": null,
       "bluesky": null,
       "mastodon": null
     }
@@ -4411,12 +4286,15 @@
     "id": "Q6027959",
     "name": "Stefan Olsson",
     "party": "Moderaterna",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
     "social": {
-      "x": null,
+      "x": {
+        "handle": "Spesam",
+        "last_post": null
+      },
       "bluesky": {
         "handle": "spesam.bsky.social",
-        "last_post": "2026-04-30T05:47:09.064Z"
+        "last_post": "2026-09-26T23:35:22.663Z"
       },
       "mastodon": null
     }
@@ -4447,8 +4325,8 @@
     }
   },
   {
-    "id": "Q114240056",
-    "name": "Susanne Nordström",
+    "id": "Q60144211",
+    "name": "Susanne Wahlström",
     "party": "Moderaterna",
     "last_check": null,
     "social": {
@@ -4469,6 +4347,23 @@
     }
   },
   {
+    "id": "Q23918417",
+    "name": "Talla Alkurdi",
+    "party": "Socialdemokraterna",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
+    "social": {
+      "x": {
+        "handle": "TallaA",
+        "last_post": null
+      },
+      "bluesky": {
+        "handle": "tallaalkurdi.bsky.social",
+        "last_post": "2025-09-18T07:30:19.904Z"
+      },
+      "mastodon": null
+    }
+  },
+  {
     "id": "Q18202339",
     "name": "Teresa Carvalho",
     "party": "Socialdemokraterna",
@@ -4483,14 +4378,25 @@
     }
   },
   {
-    "id": "Q71055616",
-    "name": "Thomas Morell",
+    "id": "Q141527856",
+    "name": "Terje Skaarnes",
     "party": "Sverigedemokraterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "last_check": null,
+    "social": {
+      "x": null,
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q141527873",
+    "name": "Therese Kristiansson",
+    "party": "Socialdemokraterna",
+    "last_check": null,
     "social": {
       "x": {
-        "handle": "ThomasMorell12",
-        "last_post": "2021-01-25T19:04:32+00:00"
+        "handle": "KristianssonT",
+        "last_post": null
       },
       "bluesky": null,
       "mastodon": null
@@ -4525,48 +4431,20 @@
     }
   },
   {
-    "id": "Q62287119",
-    "name": "Tomas Kronståhl",
-    "party": "Socialdemokraterna",
-    "last_check": null,
-    "social": {
-      "x": null,
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q63741595",
-    "name": "Tony Haddou",
+    "id": "Q123531690",
+    "name": "Tobias Smedberg",
     "party": "Vänsterpartiet",
     "last_check": null,
     "social": {
-      "x": {
-        "handle": "TonyHaddou",
-        "last_post": "closed"
-      },
+      "x": null,
       "bluesky": null,
       "mastodon": null
     }
   },
   {
-    "id": "Q114031233",
-    "name": "Torsten Elofsson",
-    "party": "Kristdemokraterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
-    "social": {
-      "x": {
-        "handle": "TorstenElofsson",
-        "last_post": "2026-01-16T18:56:25+00:00"
-      },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q520956",
-    "name": "Ulf Holm",
-    "party": "Miljöpartiet",
+    "id": "Q126003135",
+    "name": "Tomas Brandberg",
+    "party": "Sverigedemokraterna",
     "last_check": null,
     "social": {
       "x": null,
@@ -4575,9 +4453,20 @@
     }
   },
   {
-    "id": "Q114031271",
-    "name": "Ulf Lindholm",
-    "party": "Sverigedemokraterna",
+    "id": "Q141664436",
+    "name": "Tony Rahm",
+    "party": "Moderaterna",
+    "last_check": null,
+    "social": {
+      "x": null,
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q6072928",
+    "name": "Tony Ring",
+    "party": "Moderaterna",
     "last_check": null,
     "social": {
       "x": null,
@@ -4614,20 +4503,6 @@
     }
   },
   {
-    "id": "Q30000205",
-    "name": "Ulrika Heindorff",
-    "party": "Moderaterna",
-    "last_check": null,
-    "social": {
-      "x": {
-        "handle": "UlrikaHeindorff",
-        "last_post": "closed"
-      },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
     "id": "Q29040655",
     "name": "Ulrika Liljeberg",
     "party": "Centerpartiet",
@@ -4656,9 +4531,20 @@
     }
   },
   {
-    "id": "Q4983517",
-    "name": "Vasiliki Tsouplaki",
+    "id": "Q141507891",
+    "name": "Umihana Rasovic",
     "party": "Vänsterpartiet",
+    "last_check": null,
+    "social": {
+      "x": null,
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q141545249",
+    "name": "Veronica Kerr",
+    "party": "Kristdemokraterna",
     "last_check": null,
     "social": {
       "x": null,
@@ -4695,6 +4581,20 @@
     }
   },
   {
+    "id": "Q141502087",
+    "name": "Willhelm Sundman",
+    "party": "Liberalerna",
+    "last_check": null,
+    "social": {
+      "x": {
+        "handle": "wSundman",
+        "last_post": null
+      },
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
     "id": "Q70906950",
     "name": "Yasmine Eriksson",
     "party": "Sverigedemokraterna",
@@ -4704,6 +4604,17 @@
         "handle": "yasmineeriksson",
         "last_post": "2025-10-19T06:43:45+00:00"
       },
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q141503663",
+    "name": "Ylva Stadell",
+    "party": "Socialdemokraterna",
+    "last_check": null,
+    "social": {
+      "x": null,
       "bluesky": null,
       "mastodon": null
     }
@@ -4723,12 +4634,37 @@
     }
   },
   {
-    "id": "Q114031273",
-    "name": "Zara Leghissa",
+    "id": "Q116996454",
+    "name": "Zinaida Kajevic",
     "party": "Socialdemokraterna",
     "last_check": null,
     "social": {
       "x": null,
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q141503752",
+    "name": "Åsa Andersson",
+    "party": "Socialdemokraterna",
+    "last_check": null,
+    "social": {
+      "x": null,
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q4943175",
+    "name": "Åsa Coenraads",
+    "party": "Moderaterna",
+    "last_check": null,
+    "social": {
+      "x": {
+        "handle": "AsaCoenraads",
+        "last_post": null
+      },
       "bluesky": null,
       "mastodon": null
     }
@@ -4748,14 +4684,25 @@
     }
   },
   {
-    "id": "Q60823082",
-    "name": "Åsa Karlsson",
+    "id": "Q4960112",
+    "name": "Åsa Kullgren",
     "party": "Socialdemokraterna",
-    "last_check": "2026-02-01T16:34:48.133401+00:00",
+    "last_check": null,
+    "social": {
+      "x": null,
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q23916255",
+    "name": "Åsa Lindhagen",
+    "party": "Miljöpartiet",
+    "last_check": null,
     "social": {
       "x": {
-        "handle": "kimasa62",
-        "last_post": "2023-06-29T06:09:30+00:00"
+        "handle": "asalindhagen",
+        "last_post": null
       },
       "bluesky": null,
       "mastodon": null
@@ -4765,7 +4712,7 @@
     "id": "Q269859",
     "name": "Åsa Westlund",
     "party": "Socialdemokraterna",
-    "last_check": "2026-05-01T04:43:12.851259+00:00",
+    "last_check": "2026-12-01T16:57:47.256238+00:00",
     "social": {
       "x": {
         "handle": "AsaWestlund",
@@ -4773,11 +4720,11 @@
       },
       "bluesky": {
         "handle": "asawestlund.bsky.social",
-        "last_post": "2026-04-30T11:15:16.269Z"
+        "last_post": "2026-08-11T18:32:31.375Z"
       },
       "mastodon": {
         "handle": "AsaWestlund@respublicae.eu",
-        "last_post": "2024-02-14T17:22:21.173Z"
+        "last_post": null
       }
     }
   }
