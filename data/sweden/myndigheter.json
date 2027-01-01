@@ -652,17 +652,6 @@
     }
   },
   {
-    "id": "Q141532117",
-    "name": "Digitaliseringsmyndigheten",
-    "party": null,
-    "last_check": null,
-    "social": {
-      "x": null,
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
     "id": "Q2858096",
     "name": "Diskrimineringsombudsmannen",
     "party": null,
@@ -928,7 +917,7 @@
     "id": "Q6972528",
     "name": "Exportkreditnämnden",
     "party": null,
-    "last_check": "2026-12-01T16:58:25.667145+00:00",
+    "last_check": "2027-01-01T07:50:39.856242+00:00",
     "social": {
       "x": {
         "handle": "eknexport",
@@ -1304,7 +1293,7 @@
     "id": "Q783911",
     "name": "Försvarsmakten",
     "party": null,
-    "last_check": "2026-12-01T16:58:25.667145+00:00",
+    "last_check": "2027-01-01T07:50:39.856242+00:00",
     "social": {
       "x": {
         "handle": "Forsvarsmakten",
@@ -1565,7 +1554,7 @@
     "id": "Q511281",
     "name": "Götene kommun",
     "party": null,
-    "last_check": "2026-12-01T16:58:25.667145+00:00",
+    "last_check": "2027-01-01T07:50:39.856242+00:00",
     "social": {
       "x": {
         "handle": "gotenekommun",
@@ -1573,7 +1562,7 @@
       },
       "bluesky": {
         "handle": "gotenekommun.bsky.social",
-        "last_post": "2026-12-01T08:01:18.846Z"
+        "last_post": "2026-12-29T17:41:30.049Z"
       },
       "mastodon": null
     }
@@ -3574,7 +3563,7 @@
     "id": "Q218506",
     "name": "Lunds universitet",
     "party": null,
-    "last_check": "2026-12-01T16:58:25.667145+00:00",
+    "last_check": "2027-01-01T07:50:39.856242+00:00",
     "social": {
       "x": {
         "handle": "lundsuni",
@@ -3951,7 +3940,7 @@
     "id": "Q977781",
     "name": "Malmö universitet",
     "party": null,
-    "last_check": "2026-12-01T16:58:25.667145+00:00",
+    "last_check": "2027-01-01T07:50:39.856242+00:00",
     "social": {
       "x": {
         "handle": "malmouni",
@@ -3959,7 +3948,7 @@
       },
       "bluesky": {
         "handle": "mau.se",
-        "last_post": "2026-11-24T07:40:56.848Z"
+        "last_post": "2026-12-10T12:42:47.442Z"
       },
       "mastodon": null
     }
@@ -4228,7 +4217,7 @@
     "id": "Q3430725",
     "name": "Myndigheten för civilt försvar",
     "party": null,
-    "last_check": "2026-12-01T16:58:25.667145+00:00",
+    "last_check": "2027-01-01T07:50:39.856242+00:00",
     "social": {
       "x": {
         "handle": "MSBse",
@@ -4644,7 +4633,7 @@
     "id": "Q500267",
     "name": "Nyköpings kommun",
     "party": null,
-    "last_check": "2026-12-01T16:58:25.667145+00:00",
+    "last_check": "2027-01-01T07:50:39.856242+00:00",
     "social": {
       "x": {
         "handle": "nykopingskommun",
@@ -5007,20 +4996,6 @@
       "x": {
         "handle": "polisen_sverige",
         "last_post": "2026-02-06T11:43:15+00:00"
-      },
-      "bluesky": null,
-      "mastodon": null
-    }
-  },
-  {
-    "id": "Q7654818",
-    "name": "Post- och telestyrelsen",
-    "party": null,
-    "last_check": "2026-02-07T04:32:45.986604+00:00",
-    "social": {
-      "x": {
-        "handle": "PTSse",
-        "last_post": "2024-04-04T12:04:31+00:00"
       },
       "bluesky": null,
       "mastodon": null
@@ -5459,7 +5434,7 @@
     "id": "Q515373",
     "name": "Ronneby kommun",
     "party": null,
-    "last_check": "2026-12-01T16:58:25.667145+00:00",
+    "last_check": "2027-01-01T07:50:39.856242+00:00",
     "social": {
       "x": {
         "handle": "ronnebykommun",
@@ -6043,7 +6018,7 @@
     "id": "Q10677666",
     "name": "Statens beredning för medicinsk och social utvärdering",
     "party": null,
-    "last_check": "2026-12-01T16:58:25.667145+00:00",
+    "last_check": "2027-01-01T07:50:39.856242+00:00",
     "social": {
       "x": null,
       "bluesky": {
@@ -6276,7 +6251,7 @@
     "id": "Q3563936",
     "name": "Statens väg- och transportforskningsinstitut",
     "party": null,
-    "last_check": "2026-12-01T16:58:25.667145+00:00",
+    "last_check": "2027-01-01T07:50:39.856242+00:00",
     "social": {
       "x": {
         "handle": "vtisweden",
@@ -6379,7 +6354,7 @@
     "id": "Q221645",
     "name": "Stockholms universitet",
     "party": null,
-    "last_check": "2026-12-01T16:58:25.667145+00:00",
+    "last_check": "2027-01-01T07:50:39.856242+00:00",
     "social": {
       "x": {
         "handle": "stockholms_univ",
@@ -6387,7 +6362,7 @@
       },
       "bluesky": {
         "handle": "stockholm-uni.bsky.social",
-        "last_post": "2026-12-01T12:44:03.751Z"
+        "last_post": "2026-12-28T10:51:44.241Z"
       },
       "mastodon": null
     }
@@ -6734,6 +6709,17 @@
   {
     "id": "Q108058375",
     "name": "Sveriges Generalkonsulat Shanghai",
+    "party": null,
+    "last_check": null,
+    "social": {
+      "x": null,
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q7392710",
+    "name": "Sveriges Tekniska Forskningsinstitut",
     "party": null,
     "last_check": null,
     "social": {
@@ -8054,7 +8040,7 @@
     "id": "Q564652",
     "name": "Sveriges riksbank",
     "party": null,
-    "last_check": "2026-12-01T16:58:25.667145+00:00",
+    "last_check": "2027-01-01T07:50:39.856242+00:00",
     "social": {
       "x": {
         "handle": "riksbanken",
@@ -8102,6 +8088,17 @@
         "handle": "SwedenGeneva",
         "last_post": "2026-02-06T14:31:10+00:00"
       },
+      "bluesky": null,
+      "mastodon": null
+    }
+  },
+  {
+    "id": "Q139676351",
+    "name": "Sveriges utrikes underrättelsetjänst",
+    "party": null,
+    "last_check": null,
+    "social": {
+      "x": null,
       "bluesky": null,
       "mastodon": null
     }
@@ -8641,7 +8638,7 @@
     "id": "Q1144565",
     "name": "Umeå universitet",
     "party": null,
-    "last_check": "2026-12-01T16:58:25.667145+00:00",
+    "last_check": "2027-01-01T07:50:39.856242+00:00",
     "social": {
       "x": {
         "handle": "umeauniversitet",
@@ -8750,7 +8747,7 @@
     "id": "Q185246",
     "name": "Uppsala universitet",
     "party": null,
-    "last_check": "2026-12-01T16:58:25.667145+00:00",
+    "last_check": "2027-01-01T07:50:39.856242+00:00",
     "social": {
       "x": {
         "handle": "uppsalauni",
@@ -8806,7 +8803,7 @@
     "id": "Q776570",
     "name": "Utrikesdepartementet",
     "party": null,
-    "last_check": "2026-12-01T16:58:25.667145+00:00",
+    "last_check": "2027-01-01T07:50:39.856242+00:00",
     "social": {
       "x": {
         "handle": "SweMFA",
@@ -9210,7 +9207,7 @@
     "id": "Q500217",
     "name": "Växjö kommun",
     "party": null,
-    "last_check": "2026-12-01T16:58:25.667145+00:00",
+    "last_check": "2027-01-01T07:50:39.856242+00:00",
     "social": {
       "x": {
         "handle": "vaxjokommun",

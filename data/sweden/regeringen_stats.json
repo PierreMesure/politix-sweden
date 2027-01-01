@@ -2,122 +2,122 @@
   "global": {
     "all": {
       "active": 0,
-      "inactive": 17,
+      "inactive": 6,
       "closed": 1,
-      "none": 2,
-      "total": 20
+      "none": 1,
+      "total": 8
     },
     "x": {
       "active": 0,
-      "inactive": 17,
+      "inactive": 6,
       "closed": 1,
-      "none": 2,
-      "total": 20
+      "none": 1,
+      "total": 8
     },
     "bluesky": {
       "active": 0,
       "inactive": 0,
       "closed": 0,
-      "none": 20,
-      "total": 20
+      "none": 8,
+      "total": 8
     },
     "mastodon": {
       "active": 0,
       "inactive": 0,
       "closed": 0,
-      "none": 20,
-      "total": 20
+      "none": 8,
+      "total": 8
     }
   },
   "parties": {
     "Kristdemokraterna": {
       "all": {
         "active": 0,
-        "inactive": 5,
+        "inactive": 1,
         "closed": 0,
         "none": 0,
-        "total": 5
+        "total": 1
       },
       "x": {
         "active": 0,
-        "inactive": 5,
+        "inactive": 1,
         "closed": 0,
         "none": 0,
-        "total": 5
+        "total": 1
       },
       "bluesky": {
         "active": 0,
         "inactive": 0,
         "closed": 0,
-        "none": 5,
-        "total": 5
+        "none": 1,
+        "total": 1
       },
       "mastodon": {
         "active": 0,
         "inactive": 0,
         "closed": 0,
-        "none": 5,
-        "total": 5
-      }
-    },
-    "Moderaterna": {
-      "all": {
-        "active": 0,
-        "inactive": 9,
-        "closed": 0,
-        "none": 2,
-        "total": 11
-      },
-      "x": {
-        "active": 0,
-        "inactive": 9,
-        "closed": 0,
-        "none": 2,
-        "total": 11
-      },
-      "bluesky": {
-        "active": 0,
-        "inactive": 0,
-        "closed": 0,
-        "none": 11,
-        "total": 11
-      },
-      "mastodon": {
-        "active": 0,
-        "inactive": 0,
-        "closed": 0,
-        "none": 11,
-        "total": 11
+        "none": 1,
+        "total": 1
       }
     },
     "Liberalerna": {
       "all": {
         "active": 0,
-        "inactive": 3,
+        "inactive": 0,
         "closed": 1,
         "none": 0,
-        "total": 4
+        "total": 1
       },
       "x": {
         "active": 0,
-        "inactive": 3,
+        "inactive": 0,
         "closed": 1,
         "none": 0,
-        "total": 4
+        "total": 1
       },
       "bluesky": {
         "active": 0,
         "inactive": 0,
         "closed": 0,
-        "none": 4,
-        "total": 4
+        "none": 1,
+        "total": 1
       },
       "mastodon": {
         "active": 0,
         "inactive": 0,
         "closed": 0,
-        "none": 4,
-        "total": 4
+        "none": 1,
+        "total": 1
+      }
+    },
+    "Moderaterna": {
+      "all": {
+        "active": 0,
+        "inactive": 5,
+        "closed": 0,
+        "none": 1,
+        "total": 6
+      },
+      "x": {
+        "active": 0,
+        "inactive": 5,
+        "closed": 0,
+        "none": 1,
+        "total": 6
+      },
+      "bluesky": {
+        "active": 0,
+        "inactive": 0,
+        "closed": 0,
+        "none": 6,
+        "total": 6
+      },
+      "mastodon": {
+        "active": 0,
+        "inactive": 0,
+        "closed": 0,
+        "none": 6,
+        "total": 6
       }
     }
   }

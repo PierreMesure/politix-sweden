@@ -1,69 +1,69 @@
 {
   "global": {
     "all": {
-      "active": 9,
-      "inactive": 207,
-      "closed": 16,
-      "none": 124,
-      "total": 356
+      "active": 8,
+      "inactive": 211,
+      "closed": 15,
+      "none": 125,
+      "total": 359
     },
     "x": {
       "active": 0,
-      "inactive": 208,
-      "closed": 19,
-      "none": 129,
-      "total": 356
+      "inactive": 211,
+      "closed": 18,
+      "none": 130,
+      "total": 359
     },
     "bluesky": {
-      "active": 9,
-      "inactive": 28,
+      "active": 8,
+      "inactive": 29,
       "closed": 0,
-      "none": 319,
-      "total": 356
+      "none": 322,
+      "total": 359
     },
     "mastodon": {
       "active": 1,
       "inactive": 6,
       "closed": 0,
-      "none": 349,
-      "total": 356
+      "none": 352,
+      "total": 359
     }
   },
   "parties": {
-    "Liberalerna": {
+    "Centerpartiet": {
       "all": {
         "active": 0,
-        "inactive": 12,
+        "inactive": 18,
         "closed": 0,
-        "none": 7,
-        "total": 19
+        "none": 9,
+        "total": 27
       },
       "x": {
         "active": 0,
-        "inactive": 12,
+        "inactive": 18,
         "closed": 0,
-        "none": 7,
-        "total": 19
+        "none": 9,
+        "total": 27
       },
       "bluesky": {
         "active": 0,
         "inactive": 1,
         "closed": 0,
-        "none": 18,
-        "total": 19
+        "none": 26,
+        "total": 27
       },
       "mastodon": {
         "active": 0,
         "inactive": 0,
         "closed": 0,
-        "none": 19,
-        "total": 19
+        "none": 27,
+        "total": 27
       }
     },
     "Socialdemokraterna": {
       "all": {
-        "active": 1,
-        "inactive": 56,
+        "active": 2,
+        "inactive": 55,
         "closed": 8,
         "none": 35,
         "total": 100
@@ -76,8 +76,8 @@
         "total": 100
       },
       "bluesky": {
-        "active": 1,
-        "inactive": 14,
+        "active": 2,
+        "inactive": 13,
         "closed": 0,
         "none": 85,
         "total": 100
@@ -90,40 +90,10 @@
         "total": 100
       }
     },
-    "Miljöpartiet": {
-      "all": {
-        "active": 2,
-        "inactive": 14,
-        "closed": 0,
-        "none": 6,
-        "total": 22
-      },
-      "x": {
-        "active": 0,
-        "inactive": 15,
-        "closed": 0,
-        "none": 7,
-        "total": 22
-      },
-      "bluesky": {
-        "active": 2,
-        "inactive": 5,
-        "closed": 0,
-        "none": 15,
-        "total": 22
-      },
-      "mastodon": {
-        "active": 0,
-        "inactive": 1,
-        "closed": 0,
-        "none": 21,
-        "total": 22
-      }
-    },
     "Vänsterpartiet": {
       "all": {
-        "active": 4,
-        "inactive": 11,
+        "active": 3,
+        "inactive": 12,
         "closed": 1,
         "none": 14,
         "total": 30
@@ -136,8 +106,8 @@
         "total": 30
       },
       "bluesky": {
-        "active": 4,
-        "inactive": 5,
+        "active": 3,
+        "inactive": 6,
         "closed": 0,
         "none": 21,
         "total": 30
@@ -150,34 +120,94 @@
         "total": 30
       }
     },
-    "Kristdemokraterna": {
+    "Moderaterna": {
       "all": {
-        "active": 0,
-        "inactive": 15,
-        "closed": 1,
-        "none": 6,
-        "total": 22
+        "active": 1,
+        "inactive": 41,
+        "closed": 4,
+        "none": 20,
+        "total": 66
       },
       "x": {
         "active": 0,
-        "inactive": 15,
-        "closed": 1,
-        "none": 6,
-        "total": 22
+        "inactive": 42,
+        "closed": 4,
+        "none": 20,
+        "total": 66
       },
       "bluesky": {
-        "active": 0,
-        "inactive": 0,
+        "active": 1,
+        "inactive": 3,
         "closed": 0,
-        "none": 22,
-        "total": 22
+        "none": 62,
+        "total": 66
       },
       "mastodon": {
         "active": 0,
         "inactive": 0,
         "closed": 0,
-        "none": 22,
-        "total": 22
+        "none": 66,
+        "total": 66
+      }
+    },
+    "Liberalerna": {
+      "all": {
+        "active": 0,
+        "inactive": 13,
+        "closed": 0,
+        "none": 7,
+        "total": 20
+      },
+      "x": {
+        "active": 0,
+        "inactive": 13,
+        "closed": 0,
+        "none": 7,
+        "total": 20
+      },
+      "bluesky": {
+        "active": 0,
+        "inactive": 1,
+        "closed": 0,
+        "none": 19,
+        "total": 20
+      },
+      "mastodon": {
+        "active": 0,
+        "inactive": 0,
+        "closed": 0,
+        "none": 20,
+        "total": 20
+      }
+    },
+    "Kristdemokraterna": {
+      "all": {
+        "active": 0,
+        "inactive": 16,
+        "closed": 1,
+        "none": 6,
+        "total": 23
+      },
+      "x": {
+        "active": 0,
+        "inactive": 16,
+        "closed": 1,
+        "none": 6,
+        "total": 23
+      },
+      "bluesky": {
+        "active": 0,
+        "inactive": 0,
+        "closed": 0,
+        "none": 23,
+        "total": 23
+      },
+      "mastodon": {
+        "active": 0,
+        "inactive": 0,
+        "closed": 0,
+        "none": 23,
+        "total": 23
       }
     },
     "Sverigedemokraterna": {
@@ -210,64 +240,34 @@
         "total": 63
       }
     },
-    "Moderaterna": {
+    "Miljöpartiet": {
       "all": {
         "active": 2,
-        "inactive": 40,
-        "closed": 5,
-        "none": 20,
-        "total": 67
+        "inactive": 14,
+        "closed": 0,
+        "none": 6,
+        "total": 22
       },
       "x": {
         "active": 0,
-        "inactive": 42,
-        "closed": 5,
-        "none": 20,
-        "total": 67
+        "inactive": 15,
+        "closed": 0,
+        "none": 7,
+        "total": 22
       },
       "bluesky": {
         "active": 2,
-        "inactive": 2,
+        "inactive": 5,
         "closed": 0,
-        "none": 63,
-        "total": 67
+        "none": 15,
+        "total": 22
       },
       "mastodon": {
-        "active": 0,
-        "inactive": 0,
-        "closed": 0,
-        "none": 67,
-        "total": 67
-      }
-    },
-    "Centerpartiet": {
-      "all": {
-        "active": 0,
-        "inactive": 17,
-        "closed": 0,
-        "none": 9,
-        "total": 26
-      },
-      "x": {
-        "active": 0,
-        "inactive": 17,
-        "closed": 0,
-        "none": 9,
-        "total": 26
-      },
-      "bluesky": {
         "active": 0,
         "inactive": 1,
         "closed": 0,
-        "none": 25,
-        "total": 26
-      },
-      "mastodon": {
-        "active": 0,
-        "inactive": 0,
-        "closed": 0,
-        "none": 26,
-        "total": 26
+        "none": 21,
+        "total": 22
       }
     }
   }
